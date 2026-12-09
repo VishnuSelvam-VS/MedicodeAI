@@ -1,23 +1,5 @@
 # MediCodeAI — Medical Coder and Reviewer Assistant for MediClaims
 
-> **Final Year Engineering Project · Second Review**  
-> Department of Artificial Intelligence & Machine Learning  
-> Rajalakshmi Engineering College (Autonomous), Thandalam, Chennai – 602105
-
----
-
-## 👥 Project Team
-
-| Name | Roll Number | Programme |
-|------|------------|-----------|
-| Vijay R | 231501183 | B.Tech AI & ML |
-| Vishnu Selvam A | 231501186 | B.Tech AI & ML |
-| Santhosh Ragavendra T J | 231501508 | B.Tech AI & ML |
-
-**Project Guide:** Dr. J. Jasmine Gabriel — Associate Professor, Dept. of AI & ML
-
----
-
 ## 📌 Project Description
 
 **MediCodeAI** is an intelligent, end-to-end multi-agent healthcare claims intelligence system that integrates:
