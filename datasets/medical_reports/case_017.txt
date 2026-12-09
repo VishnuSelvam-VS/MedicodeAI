@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_017
+Patient ID: PAT_017
+Patient Name: Christopher King (SYNTHETIC)
+Age: 42 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Severe acute left flank pain radiating to groin, hematuria.
+
+LABORATORY & IMAGING FINDINGS:
+Non-contrast CT confirms 4mm calculus in left proximal ureter. Urinalysis RBC +++.
+
+DIAGNOSIS:
+Kidney stone
+
+PROCEDURES & INTERVENTIONS:
+CT Abdomen Pelvis non-contrast
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Tamsulosin 0.4mg PO, Ketorolac 30mg IV
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+CT identification of 4mm ureteral calculus with severe colicky flank pain.

@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_013
+Patient ID: PAT_013
+Patient Name: Kevin Walker (SYNTHETIC)
+Age: 54 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Heartburn, acid regurgitation worsening when lying down.
+
+LABORATORY & IMAGING FINDINGS:
+Barium swallow shows mild gastroesophageal reflux.
+
+DIAGNOSIS:
+GERD
+
+PROCEDURES & INTERVENTIONS:
+Esophagogram Barium swallow
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Omeprazole 20mg PO daily
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Documented acid regurgitation relieved by proton pump inhibitor.

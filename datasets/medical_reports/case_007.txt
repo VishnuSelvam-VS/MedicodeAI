@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_007
+Patient ID: PAT_007
+Patient Name: David Taylor (SYNTHETIC)
+Age: 22 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Acute right lower quadrant abdominal pain, nausea, low-grade fever.
+
+LABORATORY & IMAGING FINDINGS:
+Ultrasound reveals non-compressible dilated appendix 9mm. WBC 14,200/mcL.
+
+DIAGNOSIS:
+Unspecified acute appendicitis
+
+PROCEDURES & INTERVENTIONS:
+Laparoscopic appendectomy, Ultrasound abdomen
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Cefazolin 1g IV, Metronidazole 500mg IV
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Sonographic evidence of acute appendicitis and RLQ tenderness.

@@ -1,0 +1,27 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_018",
+  "patient_id": "PAT_018",
+  "patient_name": "Nancy Wright (SYNTHETIC)",
+  "age": 50,
+  "gender": "Female",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "Lower lumbar back ache after heavy lifting, no radicular symptoms.",
+  "history_of_present_illness": "Lower lumbar back ache after heavy lifting, no radicular symptoms.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with lower lumbar back ache after heavy lifting, no radicular symptoms.",
+  "laboratory_results": "X-ray shows mild age-appropriate lumbar spondylosis without fracture.",
+  "imaging_results": "X-ray shows mild age-appropriate lumbar spondylosis without fracture.",
+  "diagnosis": "Low back pain",
+  "procedures": [
+    "Lumbar spine X-ray 2 views",
+    "Physical therapy evaluation"
+  ],
+  "medications": [
+    "Naproxen 500mg PO BID"
+  ],
+  "treatment": "Lumbar spine X-ray 2 views, Physical therapy evaluation, Naproxen 500mg PO BID",
+  "physician_notes": "Clinical assessment supports Low back pain.",
+  "supporting_evidence": "Lumbar paraspinal muscle tenderness without neurological deficit."
+}

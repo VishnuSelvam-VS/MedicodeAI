@@ -1,0 +1,27 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_012",
+  "patient_id": "PAT_012",
+  "patient_name": "Laura Lewis (SYNTHETIC)",
+  "age": 48,
+  "gender": "Female",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "Progressive fatigue, pallor, exertional dyspnea for 3 weeks.",
+  "history_of_present_illness": "Progressive fatigue, pallor, exertional dyspnea for 3 weeks.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with progressive fatigue, pallor, exertional dyspnea for 3 weeks.",
+  "laboratory_results": "Hemoglobin 8.2 g/dL (Low), Serum Ferritin 12 ng/mL (Low).",
+  "imaging_results": "Hemoglobin 8.2 g/dL (Low), Serum Ferritin 12 ng/mL (Low).",
+  "diagnosis": "Anemia, unspecified",
+  "procedures": [
+    "Complete Blood Count (CBC)",
+    "Iron profile panel"
+  ],
+  "medications": [
+    "Ferrous Sulfate 325mg PO BID"
+  ],
+  "treatment": "Complete Blood Count (CBC), Iron profile panel, Ferrous Sulfate 325mg PO BID",
+  "physician_notes": "Clinical assessment supports Anemia, unspecified.",
+  "supporting_evidence": "Marked reduction in hemoglobin (8.2 g/dL) and depleted serum ferritin."
+}

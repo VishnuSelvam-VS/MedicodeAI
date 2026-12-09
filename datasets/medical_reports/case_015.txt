@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_015
+Patient ID: PAT_015
+Patient Name: Matthew Young (SYNTHETIC)
+Age: 33 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Persistent cough with clear sputum, chest soreness following cold.
+
+LABORATORY & IMAGING FINDINGS:
+SpO2 98% room air. Lungs clear without focal consolidation.
+
+DIAGNOSIS:
+Acute bronchitis
+
+PROCEDURES & INTERVENTIONS:
+Chest examination, Pulse oximetry
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Salbutamol inhaler, Dextromethorphan syrup
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Persistent bronchial cough post-viral URI without radiologic infiltrate.

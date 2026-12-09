@@ -1,0 +1,140 @@
+[SYNTHETIC MEDICAL REPORT — ACADEMIC DEMONSTRATION ONLY]
+NOTICE: All information is fictional and for MediCodeAI system evaluation purposes only.
+
+=============================================================
+METRO GENERAL HOSPITAL — ADMISSION RECORD
+=============================================================
+
+PATIENT INFORMATION:
+Patient ID:       PAT_TC2
+Patient Name:     David Chen (SYNTHETIC)
+Age:              45 | Gender: Male
+Admission Date:   2025-11-20
+Date of Service:  2025-11-20
+Attending Physician: Dr. Priya Sharma, MD (Pulmonology)
+Hospital:         Metro General Hospital (SYNTHETIC)
+Ward:             Respiratory Medicine Ward
+
+INSURANCE INFORMATION:
+Insurance Provider: Apex Health Plan (Pre-Auth Required Plan)
+Policy ID:        POL_AUTH_REQUIRED
+Policy Period:    2025-05-27 to 2026-05-27
+
+=============================================================
+CHIEF COMPLAINT:
+=============================================================
+Fever (38.9°C), productive cough with purulent sputum, dyspnea, 
+and chest discomfort for 5 days.
+
+=============================================================
+HISTORY OF PRESENT ILLNESS:
+=============================================================
+David Chen, a 45-year-old male, presented with a 5-day history of high-grade 
+fever (38.9°C), productive cough with purulent yellowish sputum, progressive 
+shortness of breath on exertion, and right-sided chest discomfort.
+
+He reports no prior recent travel, no contact with known TB patients, 
+and no immunocompromising conditions.
+
+=============================================================
+PAST MEDICAL HISTORY:
+=============================================================
+Non-smoker. No known chronic diseases. No prior hospitalizations.
+No known drug allergies.
+
+=============================================================
+VITAL SIGNS:
+=============================================================
+Blood Pressure: 118/76 mmHg
+Heart Rate: 104 bpm (Tachycardia)
+Respiratory Rate: 24 breaths/min (Tachypnea)
+Temperature: 38.9°C
+SpO2: 94% on room air
+
+=============================================================
+PHYSICAL EXAMINATION:
+=============================================================
+General: Alert, febrile, in mild respiratory distress.
+Respiratory: Dullness to percussion at right lower zone.
+  Decreased breath sounds and bronchial breathing at right lower lobe.
+  Crackles heard on auscultation at right base.
+Cardiovascular: Tachycardia. No murmurs.
+Abdomen: Soft, non-tender.
+
+=============================================================
+CLINICAL ASSESSMENT:
+=============================================================
+Community-acquired pneumonia (right lower lobe).
+Clinical presentation consistent with bacterial pneumonia based on:
+- High fever with productive cough
+- Tachycardia and tachypnea
+- Reduced oxygen saturation (SpO2 94%)
+- Auscultation findings: bronchial breathing at right lower zone
+- Elevated WBC with neutrophilia
+
+=============================================================
+LABORATORY FINDINGS:
+=============================================================
+- WBC Count: 16,200/mcL (Elevated — Neutrophilia 82%)
+- CRP (C-Reactive Protein): 78 mg/L (Markedly elevated)
+- Procalcitonin: 0.8 ng/mL (Elevated — bacterial infection indicator)
+- Blood Culture: Pending (sample collected on admission)
+- Sputum culture: Pending
+
+NOTE: Chest X-ray has NOT been attached to this submission.
+Attending physician requests chest radiograph but imaging report
+is not yet available in the patient file.
+
+=============================================================
+DIAGNOSIS:
+=============================================================
+PRIMARY DIAGNOSIS: Pneumonia, unspecified organism
+
+=============================================================
+PROCEDURES & INTERVENTIONS:
+=============================================================
+- Sputum culture and sensitivity
+- Blood culture x2
+- IV cannula insertion
+- Pulse oximetry monitoring
+- Antibiotic therapy initiated
+
+=============================================================
+MEDICATIONS PRESCRIBED:
+=============================================================
+- Ceftriaxone 1g IV once daily
+- Azithromycin 500mg PO once daily
+- Paracetamol 500mg PO every 6 hours as needed
+
+=============================================================
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+=============================================================
+Clinical diagnosis of community-acquired pneumonia based on fever, 
+productive cough, tachycardia, tachypnea, and auscultatory findings 
+of bronchial breathing at right lower zone.
+
+WBC: 16,200/mcL with neutrophilia (82%) supports bacterial etiology.
+CRP: 78 mg/L markedly elevated — consistent with acute bacterial infection.
+
+NOTE: Chest X-ray report is PENDING — patient taken to radiology.
+Imaging confirmation is not yet included in this record.
+
+=============================================================
+BILLING INFORMATION:
+=============================================================
+Consultation Fee: USD 200
+Laboratory Charges (CBC, CRP, Procalcitonin, Blood Culture): USD 380
+Nursing & Inpatient Care (Day 1): USD 350
+Medications (Ceftriaxone, Azithromycin): USD 280
+Total Billed Amount: USD 1,210
+
+NOTE: Original itemized hospital invoice is not attached to this claim submission.
+
+=============================================================
+AUTHORIZATION STATUS:
+=============================================================
+Policy POL_AUTH_REQUIRED requires prior authorization for planned hospitalization.
+Pre-authorization number: NOT INCLUDED IN SUBMISSION
+Authorization evidence: MISSING from submitted documentation.
+
+[END OF SYNTHETIC MEDICAL REPORT — TEST CASE 2: REQUEST INFORMATION]

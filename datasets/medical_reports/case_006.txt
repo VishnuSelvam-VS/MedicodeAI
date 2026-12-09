@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_006
+Patient ID: PAT_006
+Patient Name: Sarah Wilson (SYNTHETIC)
+Age: 29 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Severe right wrist pain and deformity after slipping on ice.
+
+LABORATORY & IMAGING FINDINGS:
+X-ray confirms distal radial fracture with dorsal displacement.
+
+DIAGNOSIS:
+Fracture of right radius
+
+PROCEDURES & INTERVENTIONS:
+Open reduction internal fixation (ORIF) right radius, Wrist Radiograph
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Paracetamol 500mg, Tramadol 50mg
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Radiographic verification of distal radial fracture requiring ORIF alignment.

@@ -1,0 +1,26 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_013",
+  "patient_id": "PAT_013",
+  "patient_name": "Kevin Walker (SYNTHETIC)",
+  "age": 54,
+  "gender": "Male",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "Heartburn, acid regurgitation worsening when lying down.",
+  "history_of_present_illness": "Heartburn, acid regurgitation worsening when lying down.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with heartburn, acid regurgitation worsening when lying down.",
+  "laboratory_results": "Barium swallow shows mild gastroesophageal reflux.",
+  "imaging_results": "Barium swallow shows mild gastroesophageal reflux.",
+  "diagnosis": "GERD",
+  "procedures": [
+    "Esophagogram Barium swallow"
+  ],
+  "medications": [
+    "Omeprazole 20mg PO daily"
+  ],
+  "treatment": "Esophagogram Barium swallow, Omeprazole 20mg PO daily",
+  "physician_notes": "Clinical assessment supports GERD.",
+  "supporting_evidence": "Documented acid regurgitation relieved by proton pump inhibitor."
+}

@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_024
+Patient ID: PAT_024
+Patient Name: Dorothy Nelson (SYNTHETIC)
+Age: 63 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Right wrist fracture noted on chart.
+
+LABORATORY & IMAGING FINDINGS:
+No operative procedure note attached.
+
+DIAGNOSIS:
+Fracture of right radius
+
+PROCEDURES & INTERVENTIONS:
+
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Paracetamol
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Fracture diagnosed but no surgery procedure note in chart.

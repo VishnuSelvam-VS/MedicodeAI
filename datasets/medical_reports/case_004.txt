@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_004
+Patient ID: PAT_004
+Patient Name: Emily Davis (SYNTHETIC)
+Age: 45 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+High fever, chills, productive cough with rusty sputum, dyspnea.
+
+LABORATORY & IMAGING FINDINGS:
+Chest X-ray confirms right lower lobe opacity consolidation. WBC 15,800/mcL.
+
+DIAGNOSIS:
+Pneumonia, unspecified organism
+
+PROCEDURES & INTERVENTIONS:
+Chest X-ray 2 views, Sputum culture
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Ceftriaxone 1g IV daily, Azithromycin 500mg PO
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Chest radiograph showing lobar consolidation with fever and leukocytosis.

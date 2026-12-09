@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_014
+Patient ID: PAT_014
+Patient Name: Barbara Hall (SYNTHETIC)
+Age: 67 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Chronic bilateral knee pain, stiffness worsening with weight bearing.
+
+LABORATORY & IMAGING FINDINGS:
+X-ray shows joint space narrowing and subchondral sclerosis.
+
+DIAGNOSIS:
+Osteoarthritis
+
+PROCEDURES & INTERVENTIONS:
+Knee X-ray bilateral weight-bearing
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Ibuprofen 400mg PO TID
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Radiographic evidence of knee joint space narrowing and osteophytes.

@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_025
+Patient ID: PAT_025
+Patient Name: George Carter (SYNTHETIC)
+Age: 51 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Patient denies chest pain. Severe chest pain noted.
+
+LABORATORY & IMAGING FINDINGS:
+ECG shows sinus rhythm.
+
+DIAGNOSIS:
+Hypertension
+
+PROCEDURES & INTERVENTIONS:
+ECG
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Amlodipine
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Chart states 'denies chest pain' and 'severe chest pain' simultaneously.

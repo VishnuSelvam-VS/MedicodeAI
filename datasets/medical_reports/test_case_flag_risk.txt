@@ -1,0 +1,117 @@
+[SYNTHETIC MEDICAL REPORT — ACADEMIC DEMONSTRATION ONLY]
+NOTICE: All information is fictional and for MediCodeAI system evaluation purposes only.
+
+=============================================================
+METRO GENERAL HOSPITAL — OUTPATIENT ENCOUNTER RECORD
+=============================================================
+
+PATIENT INFORMATION:
+Patient ID:       PAT_TC3
+Patient Name:     Maria Santos (SYNTHETIC)
+Age:              52 | Gender: Female
+Date of Service:  2025-03-10
+Attending Physician: Dr. Omar Hassan, MD (Gastroenterology)
+Hospital:         Metro General Hospital (SYNTHETIC)
+
+INSURANCE INFORMATION:
+Insurance Provider: Apex Health Plan (Expired Plan)
+Policy ID:        POL_EXPIRED_99
+Policy Period:    2024-01-01 to 2024-12-31
+NOTE: Policy expired on 2024-12-31. Service date 2025-03-10 is OUTSIDE coverage period.
+
+=============================================================
+CHIEF COMPLAINT:
+=============================================================
+Epigastric burning pain, nausea, and postprandial discomfort for 2 weeks.
+
+=============================================================
+HISTORY OF PRESENT ILLNESS:
+=============================================================
+Maria Santos, a 52-year-old female, presented with a 2-week history of 
+burning epigastric pain, worsening after meals, associated with nausea 
+and occasional bloating. No hematemesis, melena, or weight loss.
+
+=============================================================
+PAST MEDICAL HISTORY:
+=============================================================
+Type 2 diabetes mellitus (historical — diagnosed 5 years ago, managed with diet).
+No active medications. No known drug allergies.
+
+NOTE: Type 2 diabetes is historical/chronic background condition, 
+NOT the reason for this encounter.
+
+=============================================================
+VITAL SIGNS:
+=============================================================
+Blood Pressure: 128/84 mmHg
+Heart Rate: 78 bpm
+Respiratory Rate: 16 breaths/min
+Temperature: 37.1°C
+SpO2: 99% on room air
+
+=============================================================
+PHYSICAL EXAMINATION:
+=============================================================
+General: Alert and well-oriented, no acute distress.
+Abdomen: Mild epigastric tenderness on deep palpation.
+  No guarding, rigidity, or rebound tenderness.
+  Bowel sounds normal.
+No signs of peritoneal irritation.
+
+=============================================================
+LABORATORY & IMAGING FINDINGS:
+=============================================================
+- H. Pylori Urea Breath Test: POSITIVE
+- Upper GI Endoscopy: Performed — erythematous gastric mucosa with 
+  superficial erosions noted in the antrum. No active bleeding observed.
+- Biopsy: Chronic active gastritis consistent with H. Pylori gastritis.
+
+=============================================================
+DIAGNOSIS:
+=============================================================
+PRIMARY DIAGNOSIS: Gastritis, unspecified
+
+=============================================================
+PROCEDURES & INTERVENTIONS:
+=============================================================
+- Upper gastrointestinal endoscopy with biopsy
+- H. Pylori urea breath test
+
+=============================================================
+MEDICATIONS PRESCRIBED:
+=============================================================
+- Pantoprazole 40mg PO once daily (Proton pump inhibitor)
+- Amoxicillin 1g PO twice daily (H. Pylori eradication)
+- Clarithromycin 500mg PO twice daily (H. Pylori eradication)
+
+=============================================================
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+=============================================================
+Confirmed gastritis with endoscopic visualization of gastric mucosal 
+erythema and superficial erosions. Positive H. Pylori urea breath test 
+and biopsy confirming chronic active H. Pylori gastritis.
+
+Triple therapy initiated for H. Pylori eradication.
+
+=============================================================
+BILLING INFORMATION:
+=============================================================
+Consultation Fee: USD 200
+Endoscopy Procedure: USD 1,200
+Biopsy: USD 350
+Laboratory (H. Pylori UBT): USD 180
+Medications: USD 160
+Total Billed Amount: USD 2,090
+
+=============================================================
+POLICY STATUS NOTE:
+=============================================================
+Patient's insurance policy POL_EXPIRED_99 has a coverage period of 
+2024-01-01 to 2024-12-31.
+
+This service was rendered on 2025-03-10, which is AFTER the policy 
+expiry date of 2024-12-31.
+
+The policy was NOT active on the date of service.
+
+[END OF SYNTHETIC MEDICAL REPORT — TEST CASE 3: FLAG / DENIAL RISK]

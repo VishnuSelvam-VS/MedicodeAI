@@ -1,0 +1,27 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_003",
+  "patient_id": "PAT_003",
+  "patient_name": "Robert Johnson (SYNTHETIC)",
+  "age": 61,
+  "gender": "Male",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "Occasional occipital headache, routine blood pressure monitoring.",
+  "history_of_present_illness": "Occasional occipital headache, routine blood pressure monitoring.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with occasional occipital headache, routine blood pressure monitoring.",
+  "laboratory_results": "Blood pressure 158/96 mmHg, Serum creatinine 1.0 mg/dL.",
+  "imaging_results": "Blood pressure 158/96 mmHg, Serum creatinine 1.0 mg/dL.",
+  "diagnosis": "Essential primary hypertension",
+  "procedures": [
+    "12-lead Electrocardiogram (ECG)",
+    "Blood pressure monitoring"
+  ],
+  "medications": [
+    "Amlodipine 5mg PO daily"
+  ],
+  "treatment": "12-lead Electrocardiogram (ECG), Blood pressure monitoring, Amlodipine 5mg PO daily",
+  "physician_notes": "Clinical assessment supports Essential primary hypertension.",
+  "supporting_evidence": "Consistently elevated resting blood pressure of 158/96 mmHg."
+}

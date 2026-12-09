@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_010
+Patient ID: PAT_010
+Patient Name: Jessica Martin (SYNTHETIC)
+Age: 41 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Epigastric burning pain, postprandial fullness, nausea after meals.
+
+LABORATORY & IMAGING FINDINGS:
+Endoscopy reveals diffuse gastric mucosal erythema without active bleeding.
+
+DIAGNOSIS:
+Gastritis, unspecified
+
+PROCEDURES & INTERVENTIONS:
+Upper gastrointestinal endoscopy
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Pantoprazole 40mg PO daily
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Endoscopic visualization of erythematous gastric mucosa.

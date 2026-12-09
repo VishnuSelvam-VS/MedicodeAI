@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_019
+Patient ID: PAT_019
+Patient Name: Joshua Scott (SYNTHETIC)
+Age: 19 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Right earache, feeling of fullness, decreased hearing.
+
+LABORATORY & IMAGING FINDINGS:
+Otoscopy reveals erythematous, bulging right tympanic membrane.
+
+DIAGNOSIS:
+Otitis media
+
+PROCEDURES & INTERVENTIONS:
+Otoscopic examination
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Amoxicillin 500mg PO TID
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Erythematous and bulging tympanic membrane on otoscopic exam.

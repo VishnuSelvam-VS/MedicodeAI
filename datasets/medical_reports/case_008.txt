@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_008
+Patient ID: PAT_008
+Patient Name: Amanda White (SYNTHETIC)
+Age: 37 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Dysuria, urinary frequency, urgency, suprapubic pain for 2 days.
+
+LABORATORY & IMAGING FINDINGS:
+Urine dipstick positive for nitrites and leukocyte esterase. WBC > 50/HPF.
+
+DIAGNOSIS:
+Urinary tract infection, site not specified
+
+PROCEDURES & INTERVENTIONS:
+Urine dipstick analysis, Urine culture and sensitivity
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Ciprofloxacin 500mg PO BID
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Positive leukocyte esterase and nitrites in urine analysis.

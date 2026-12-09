@@ -1,0 +1,26 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_021",
+  "patient_id": "PAT_021",
+  "patient_name": "Brian Adams (SYNTHETIC)",
+  "age": 30,
+  "gender": "Male",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "High fever, chills, severe retro-orbital headache.",
+  "history_of_present_illness": "High fever, chills, severe retro-orbital headache.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with high fever, chills, severe retro-orbital headache.",
+  "laboratory_results": "Positive NS1 antigen test. Platelets 75,000/mcL.",
+  "imaging_results": "Positive NS1 antigen test. Platelets 75,000/mcL.",
+  "diagnosis": "Dengue fever",
+  "procedures": [
+    "IV Fluid protocol"
+  ],
+  "medications": [
+    "Paracetamol 500mg"
+  ],
+  "treatment": "IV Fluid protocol, Paracetamol 500mg",
+  "physician_notes": "Clinical assessment supports Dengue fever.",
+  "supporting_evidence": "Positive Dengue NS1 test with documented high fever."
+}

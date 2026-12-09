@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_022
+Patient ID: PAT_022
+Patient Name: Helen Baker (SYNTHETIC)
+Age: 44 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Patient evaluated for non-specific lethargy and tiredness.
+
+LABORATORY & IMAGING FINDINGS:
+Routine blood panel within normal limits.
+
+DIAGNOSIS:
+
+
+PROCEDURES & INTERVENTIONS:
+General physical exam
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Vitamin D supplement
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+No explicit diagnosis keyword specified in chart.

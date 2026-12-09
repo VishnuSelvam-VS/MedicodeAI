@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_002
+Patient ID: PAT_002
+Patient Name: Jane Smith (SYNTHETIC)
+Age: 52 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Increased thirst, frequent urination, fatigue over past 2 months.
+
+LABORATORY & IMAGING FINDINGS:
+Fasting Blood Glucose 195 mg/dL, HbA1c 8.8%.
+
+DIAGNOSIS:
+Type 2 diabetes mellitus without complications
+
+PROCEDURES & INTERVENTIONS:
+Fasting blood glucose panel, HbA1c assay
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Metformin 500mg PO BID
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Elevated HbA1c of 8.8% and fasting blood sugar of 195 mg/dL.

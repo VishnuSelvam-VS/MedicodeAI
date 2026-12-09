@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_020
+Patient ID: PAT_020
+Patient Name: Karen Green (SYNTHETIC)
+Age: 35 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Watery diarrhea, vomiting, abdominal cramping for 24 hours.
+
+LABORATORY & IMAGING FINDINGS:
+Stool exam negative for occult blood. Electrolytes normal.
+
+DIAGNOSIS:
+Gastroenteritis
+
+PROCEDURES & INTERVENTIONS:
+Oral rehydration protocol
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Ondansetron 4mg PO, Oral Rehydration Salts
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Acute non-bloody watery diarrhea with hyperactive bowel sounds.

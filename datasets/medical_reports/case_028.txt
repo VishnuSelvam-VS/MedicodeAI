@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_028
+Patient ID: PAT_028
+Patient Name: Kenneth Perez (SYNTHETIC)
+Age: 71 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Complex multi-symptom encounter with missing records.
+
+LABORATORY & IMAGING FINDINGS:
+No lab records.
+
+DIAGNOSIS:
+Unspecified illness
+
+PROCEDURES & INTERVENTIONS:
+
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+High denial risk indicators across missing fields and quality score.

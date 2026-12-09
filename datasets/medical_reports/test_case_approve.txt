@@ -1,0 +1,140 @@
+[SYNTHETIC MEDICAL REPORT — ACADEMIC DEMONSTRATION ONLY]
+NOTICE: All information is fictional and for MediCodeAI system evaluation purposes only.
+
+=============================================================
+METRO GENERAL HOSPITAL — DISCHARGE SUMMARY
+=============================================================
+
+PATIENT INFORMATION:
+Patient ID:       PAT_TC1
+Patient Name:     Alice Johnson (SYNTHETIC)
+Age:              38 | Gender: Female
+Admission Date:   2025-11-11
+Discharge Date:   2025-11-15
+Date of Service:  2025-11-11
+Attending Physician: Dr. Ramesh Kumar, MD (Internal Medicine)
+Hospital:         Metro General Hospital (SYNTHETIC)
+Ward:             Medical Ward B
+
+INSURANCE INFORMATION:
+Insurance Provider: Apex Health Plan (Gold Comprehensive)
+Policy ID:        POL_GOLD_01
+Policy Period:    2025-01-01 to 2026-12-31
+
+=============================================================
+CHIEF COMPLAINT:
+=============================================================
+High fever (39.8°C), severe retro-orbital headache, myalgia, fatigue, 
+and skin rash for 4 days. No prior similar illness.
+
+=============================================================
+HISTORY OF PRESENT ILLNESS:
+=============================================================
+Alice Johnson, a 38-year-old female, presented to the Emergency Department 
+on 2025-11-11 with a 4-day history of high-grade fever peaking at 39.8°C, 
+severe retro-orbital headache, diffuse myalgia, arthralgia, and skin rash. 
+She reported fatigue and loss of appetite. No vomiting, bleeding, or altered 
+consciousness was noted.
+
+=============================================================
+PAST MEDICAL HISTORY:
+=============================================================
+No known chronic conditions. No prior hospitalization. No known drug allergies.
+
+=============================================================
+VITAL SIGNS:
+=============================================================
+Blood Pressure: 110/70 mmHg
+Heart Rate: 96 bpm
+Respiratory Rate: 18 breaths/min
+Temperature: 39.8°C
+SpO2: 98% on room air
+
+=============================================================
+PHYSICAL EXAMINATION:
+=============================================================
+General: Alert, conscious, febrile. Flushed face, mild dehydration noted.
+Skin: Maculopapular rash on trunk and extremities.
+Eyes: Mild conjunctival injection, retro-orbital tenderness on palpation.
+Musculoskeletal: Diffuse myalgia and arthralgia.
+Abdomen: Mild hepatomegaly on palpation. No splenomegaly.
+Lymphadenopathy: Mild bilateral cervical lymphadenopathy.
+
+=============================================================
+LABORATORY & IMAGING FINDINGS:
+=============================================================
+- NS1 Antigen Test: POSITIVE (Dengue)
+- IgM Antibody (Dengue): POSITIVE
+- Complete Blood Count (CBC):
+  Platelet Count: 72,000/mcL (Low - reference: 150,000-400,000)
+  WBC: 3,800/mcL (Low - Leukopenia)
+  Hematocrit: 44%
+  Hemoglobin: 13.5 g/dL
+- Liver Function Test:
+  AST: 88 U/L (Elevated)
+  ALT: 72 U/L (Elevated)
+- Serum Creatinine: 0.9 mg/dL (Normal)
+- Urine Analysis: Normal, no proteinuria
+- Chest X-ray PA view: No pleural effusion, no pneumonia infiltrate
+
+=============================================================
+DIAGNOSIS:
+=============================================================
+PRIMARY DIAGNOSIS: Dengue fever [classical dengue]
+
+=============================================================
+PROCEDURES & INTERVENTIONS:
+=============================================================
+- Intravenous fluid resuscitation with Isotonic Normal Saline (IV NS)
+- Complete Blood Count (CBC) monitoring every 12 hours
+- Platelet count monitoring
+- Chest X-ray PA view (2 views)
+
+=============================================================
+MEDICATIONS PRESCRIBED:
+=============================================================
+- Paracetamol 500mg PO every 6 hours (for fever and pain)
+- Isotonic Normal Saline 500mL IV at 80 mL/hour
+- Oral Rehydration Salts (ORS) encouraged
+
+=============================================================
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+=============================================================
+Clinical assessment confirms community-acquired Dengue fever based on:
+- Positive Dengue NS1 antigen test
+- Positive Dengue IgM antibody
+- Acute thrombocytopenia (platelet 72,000/mcL)
+- Leukopenia (WBC 3,800/mcL)
+- Characteristic fever pattern and retro-orbital headache
+- Maculopapular skin rash consistent with dengue exanthem
+
+Patient managed conservatively with IV fluids and antipyretics.
+No signs of severe dengue or dengue hemorrhagic fever.
+Platelet count showed improving trend on Day 4.
+
+DISCHARGE CONDITION: Stable. Platelet count recovering (95,000/mcL on discharge).
+
+=============================================================
+BILLING INFORMATION:
+=============================================================
+Consultation Fee: USD 150
+Laboratory Charges (CBC x4, NS1, IgM, LFT, Creatinine): USD 320
+Imaging (Chest X-ray): USD 180
+IV Fluid & Medication: USD 240
+Nursing & Inpatient Care (4 nights): USD 600
+Total Billed Amount: USD 1,490
+
+=============================================================
+AUTHORIZATION:
+=============================================================
+Pre-authorization: NOT REQUIRED (Gold Comprehensive Plan, non-elective admission)
+Emergency admission — prior authorization exempted per policy terms.
+
+=============================================================
+CLINICAL SUMMARY:
+=============================================================
+Patient admitted with confirmed Dengue fever supported by positive NS1 antigen 
+test, IgM serology, thrombocytopenia, and clinical presentation. Treatment with 
+IV fluids and antipyretics. Discharged in stable condition with platelet recovery.
+
+[END OF SYNTHETIC MEDICAL REPORT — TEST CASE 1: APPROVE]

@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_005
+Patient ID: PAT_005
+Patient Name: Michael Brown (SYNTHETIC)
+Age: 28 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Acute shortness of breath, wheezing, chest tightness following viral illness.
+
+LABORATORY & IMAGING FINDINGS:
+Physical exam reveals bilateral expiratory wheezing. Peak flow 62% predicted.
+
+DIAGNOSIS:
+Unspecified asthma, uncomplicated
+
+PROCEDURES & INTERVENTIONS:
+Spirometry pulmonary function test, Nebulizer therapy
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Salbutamol inhaler 100mcg, Budesonide inhaler
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Bilateral expiratory wheezing on auscultation and reduced peak flow rate.

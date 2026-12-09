@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_029
+Patient ID: PAT_029
+Patient Name: John Doe (SYNTHETIC)
+Age: 34 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+High fever, retro-orbital pain, severe joint body aches for 3 days.
+
+LABORATORY & IMAGING FINDINGS:
+Positive Dengue NS1 antigen.
+
+DIAGNOSIS:
+Dengue fever
+
+PROCEDURES & INTERVENTIONS:
+Intravenous fluid resuscitation
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Paracetamol 500mg IV
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Duplicate claim submission for CASE_001.

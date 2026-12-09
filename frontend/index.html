@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCodeAI &mdash; Healthcare Claims Intelligence</title>
+  <meta name="description" content="MediCodeAI: AI-powered healthcare claims intelligence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=11">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+<div class="app-layout">
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-icon"><i data-lucide="shield-check" stroke-width="2.5"></i></div>
+    <div class="brand-text"><h2>MediCodeAI</h2><span>Claims Intelligence</span></div>
+  </div>
+  <nav class="nav-menu">
+    <div class="nav-group-label">WORKSPACE</div>
+    <button class="nav-item active" data-tab="dashboard"><i data-lucide="layout-dashboard"></i> Dashboard</button>
+    <button class="nav-item" data-tab="claims"><i data-lucide="layers"></i> Claims</button>
+    <button class="nav-item" data-tab="new-claim"><i data-lucide="plus-circle"></i> New Claim</button>
+    <button class="nav-item" data-tab="queue"><i data-lucide="clock"></i> Processing Queue</button>
+    <div class="nav-group-label mt-4">INTELLIGENCE</div>
+    <button class="nav-item" data-tab="clinical" disabled><i data-lucide="activity"></i> Clinical Analysis</button>
+    <button class="nav-item" data-tab="coding" disabled><i data-lucide="code"></i> Medical Coding</button>
+    <button class="nav-item" data-tab="billing" disabled><i data-lucide="dollar-sign"></i> Billing Validation</button>
+    <button class="nav-item" data-tab="insurance" disabled><i data-lucide="shield"></i> Insurance Review</button>
+    <div class="nav-group-label mt-4">OPERATIONS</div>
+    <button class="nav-item" data-tab="human-review"><i data-lucide="alert-triangle"></i> Human Review</button>
+    <button class="nav-item" data-tab="audit"><i data-lucide="history"></i> Audit Trail</button>
+    <button class="nav-item" data-tab="reports"><i data-lucide="bar-chart-2"></i> Reports</button>
+    <div class="nav-group-label mt-4">SYSTEM</div>
+    <button class="nav-item" data-tab="settings"><i data-lucide="settings"></i> Settings</button>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="kb-status" id="kb-status"><div class="kb-dot active" id="kb-dot"></div><span id="kb-label">System Online</span></div>
+  </div>
+</aside><main class="main-content">
+<header class="topbar">
+  <div class="topbar-title"><h1 id="page-title">Good evening, MediCodeAI</h1><p id="page-subtitle">Claims Intelligence Overview</p></div>
+  <div class="topbar-actions"><div class="status-chip" id="system-status-chip"><span class="status-dot"></span> System Ready</div></div>
+</header>
+<!-- 1. DASHBOARD -->
+<section id="view-dashboard" class="tab-view active">
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-icon"><i data-lucide="file-text"></i></div><div class="stat-body"><div class="stat-value" id="dash-total-claims">—</div><div class="stat-label">Claims Processed</div></div></div>
+    <div class="stat-card"><div class="stat-icon text-emerald"><i data-lucide="check-circle"></i></div><div class="stat-body"><div class="stat-value" id="dash-approval-rate">—</div><div class="stat-label text-emerald">Approval Rate</div></div></div>
+    <div class="stat-card"><div class="stat-icon text-amber"><i data-lucide="alert-triangle"></i></div><div class="stat-body"><div class="stat-value" id="dash-review-count">—</div><div class="stat-label text-amber">Pending Review</div></div></div>
+    <div class="stat-card"><div class="stat-icon text-emerald"><i data-lucide="shield-check"></i></div><div class="stat-body"><div class="stat-value" id="dash-approved-count">—</div><div class="stat-label text-emerald">Approved</div></div></div>
+  </div>
+  <div style="font-size:0.72rem;color:var(--text-muted);text-align:right;margin-top:4px;" id="dash-stats-updated"></div>
+  <div class="dash-panel mt-4"><h3 class="panel-title">SYSTEM STATUS</h3><div id="startup-status-body"><p style="font-size:0.82rem;color:var(--text-muted);">Loading...</p></div></div>
+  <div class="dash-panel mt-4 hidden" id="pipeline-preview">
+    <h3 class="panel-title">PIPELINE STAGES</h3>
+    <div class="pipeline-steps">
+      <div class="prog-step" id="ps-ocr" data-state="pending"><span class="ps-name">OCR</span><span class="ps-detail">&mdash;</span></div>
+      <div class="prog-step" id="ps-clinical" data-state="pending"><span class="ps-name">Clinical</span><span class="ps-detail">&mdash;</span></div>
+      <div class="prog-step" id="ps-coding" data-state="pending"><span class="ps-name">Coding</span><span class="ps-detail">&mdash;</span></div>
+      <div class="prog-step" id="ps-billing" data-state="pending"><span class="ps-name">Billing</span><span class="ps-detail">&mdash;</span></div>
+      <div class="prog-step" id="ps-insurance" data-state="pending"><span class="ps-name">Insurance</span><span class="ps-detail">&mdash;</span></div>
+      <div class="prog-step" id="ps-denial" data-state="pending"><span class="ps-name">Denial Risk</span><span class="ps-detail">&mdash;</span></div>
+    </div>
+  </div>
+  <div class="dash-panel mt-4">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;"><h3 class="panel-title" style="margin:0">RECENT CLAIMS</h3><button class="btn btn-outline btn-sm" onclick="loadDashboard()"><i data-lucide="refresh-cw" style="width:12px;height:12px;"></i> Refresh</button></div>
+    <table class="data-table"><thead><tr><th>Case ID</th><th>Patient</th><th>ICD-10</th><th>Risk</th><th>Status</th><th>Date</th></tr></thead>
+    <tbody id="dash-recent-claims-body">
+      <tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:16px;">Loading live data…</td></tr>
+    </tbody></table>
+  </div>
+</section>
+<!-- 2. CLAIMS -->
+<section id="view-claims" class="tab-view">
+  <div class="dash-panel"><h3 class="panel-title">CLAIMS REGISTER</h3>
+    <div style="display:flex;justify-content:flex-end;margin-bottom:10px;"><button class="btn btn-outline btn-sm" onclick="loadClaimsRegister()"><i data-lucide="refresh-cw" style="width:12px;height:12px;"></i> Refresh</button></div>
+    <table class="data-table"><thead><tr><th>Claim ID</th><th>Patient</th><th>Provider</th><th>ICD-10</th><th>Risk</th><th>Status</th><th>Date</th><th>Action</th></tr></thead>
+    <tbody id="claims-register-body">
+      <tr><td colspan="8" style="text-align:center;color:var(--text-muted);padding:16px;">Loading claims…</td></tr>
+    </tbody></table>
+  </div>
+</section><!-- 3. NEW CLAIM TAB -->
+<section id="view-new-claim" class="tab-view">
+  <div class="upload-section" id="upload-section">
+    <div class="upload-header"><h2>New Claim Analysis</h2><p style="color:var(--text-muted);font-size:0.88rem;">Upload a medical document for AI-powered claim analysis</p></div>
+    <div class="upload-meta-row">
+      <div class="meta-field">
+        <label for="inp-patient-id">Patient ID</label>
+        <input type="text" id="inp-patient-id" class="input-field" value="" placeholder="Auto-detected from document / Enter patient ID">
+        <div id="patient-id-hint" class="meta-hint"></div>
+      </div>
+      <div class="meta-field">
+        <label for="inp-provider-id">Provider ID</label>
+        <input type="text" id="inp-provider-id" class="input-field" value="" placeholder="Auto-detected from document / Enter provider ID">
+        <div id="provider-id-hint" class="meta-hint"></div>
+      </div>
+    </div>
+    <div class="dropzone" id="dropzone">
+      <input type="file" id="file-input" hidden>
+      <i data-lucide="upload-cloud" class="upload-icon"></i>
+      <p>Drop medical report here</p>
+      <span class="file-types">PDF &bull; PNG &bull; JPG &bull; JSON &bull; TXT</span>
+    </div>
+    <div class="upload-actions"><button class="btn btn-primary" id="btn-analyze" disabled><i data-lucide="zap"></i> Analyze Claim</button></div>
+  </div>
+  <!-- Report Card -->
+  <div class="report-card hidden" id="report-card">
+    <div class="report-actions-bar">
+      <button class="btn btn-outline btn-sm" id="btn-new-upload"><i data-lucide="upload"></i> New Upload</button>
+      <button class="btn btn-outline btn-sm" id="btn-dl-json"><i data-lucide="download"></i> Download JSON</button>
+    </div>
+    <div class="case-header">
+      <div class="case-header-main"><h2 id="res-case-id">CASE-20260930-F00FBF</h2><span class="badge badge-amber" id="res-status-badge">PENDING HUMAN REVIEW</span></div>
+      <div class="case-header-sub" id="res-claim-meta-sub">
+        <span class="res-meta-item">Patient ID: <strong id="res-patient-id">—</strong></span>
+        <span class="res-meta-sep">&bull;</span>
+        <span class="res-meta-item">Provider ID: <strong id="res-provider-id">—</strong></span>
+        <span class="res-meta-sep">&bull;</span>
+        <span class="res-meta-item">Document ID: <strong id="res-document-id">—</strong></span>
+      </div>
+    </div>
+    <div class="summary-cards">
+      <div class="summary-card"><div class="sc-title">DOCUMENT OCR</div><div class="sc-val" id="res-sc-doc-val">95%</div><div class="sc-sub">Confidence</div></div>
+      <div class="summary-card"><div class="sc-title">CODING</div><div class="sc-val" id="res-sc-coding-val">VALIDATED</div><div class="sc-sub">ICD/CPT/HCPCS</div></div>
+      <div class="summary-card">
+        <div class="sc-title">INSURANCE</div>
+        <div class="sc-val text-amber" id="res-sc-ins-val">FINANCIAL REVIEW</div>
+        <div class="sc-sub" id="res-sc-ins-sub">FINANCIAL REVIEW</div>
+      </div>
+      <div class="summary-card sc-financial"><div class="sc-title">CLAIM VALUE</div><div class="sc-val sc-claim-amount" id="res-sc-claim-amount">&mdash;</div><div class="sc-sub" id="res-sc-claim-currency">USD</div></div>
+      <div class="summary-card sc-financial"><div class="sc-title">FINANCIAL COVERAGE</div><div class="sc-val" id="res-sc-fin-status">&mdash;</div><div class="sc-sub" id="res-sc-fin-sub">COVERAGE STATUS</div></div>
+    </div>
+    <div class="result-tabs">
+      <button class="res-tab active" data-res-tab="overview">Overview</button>
+      <button class="res-tab" data-res-tab="clinical">Clinical</button>
+      <button class="res-tab" data-res-tab="coding">Coding</button>
+      <button class="res-tab" data-res-tab="insurance">Insurance</button>
+    </div>
+    <div class="result-content">
+      <!-- OVERVIEW SUB-TAB -->
+      <div id="res-view-overview" class="res-subview active">
+        <div class="dash-panel mb-4">
+          <h3 class="panel-title">CLAIM IDENTIFIERS & ISOLATION</h3>
+          <div class="kv-grid">
+            <div class="kv-pair"><span class="k">Case ID</span><span class="v" id="rpt-case-id-val">—</span></div>
+            <div class="kv-pair"><span class="k">Document ID</span><span class="v" id="rpt-doc-id-val">—</span></div>
+            <div class="kv-pair"><span class="k">Patient ID</span><span class="v" id="rpt-patient-id-val">—</span></div>
+            <div class="kv-pair"><span class="k">Provider ID</span><span class="v" id="rpt-provider-id-val">—</span></div>
+          </div>
+        </div>
+        <div class="dash-panel"><h3 class="panel-title">CLAIM RISK ANALYSIS</h3>
+          <div class="risk-panel" id="risk-panel">
+            <div class="risk-level risk-medium">MEDIUM RISK</div>
+            <ul class="risk-list" id="risk-list">
+              <li class="risk-item warning">&#9888; Documentation incomplete</li>
+              <li class="risk-item ok">&#10003; Policy active</li>
+              <li class="risk-item ok">&#10003; Coverage valid</li>
+              <li class="risk-item ok">&#10003; Authorization obtained</li>
+              <li class="risk-item ok">&#10003; Medical necessity supported</li>
+              <li class="risk-item ok">&#10003; Billing consistent</li>
+            </ul>
+            <button class="btn btn-outline btn-sm mt-3" onclick="openEvidenceDrawer('documentation')">Why? &rarr;</button>
+          </div>
+        </div>
+      </div><!-- INSURANCE SUB-TAB -->
+<div id="res-view-insurance" class="res-subview">
+<div class="insurance-review-sheet">
+<h3 class="sheet-title">INSURANCE VALIDATION</h3>
+<div class="sheet-section">
+  <h4 class="section-title">Policy</h4>
+  <div class="kv-grid">
+    <div class="kv-pair"><span class="k">Provider</span><span class="v" id="ins-provider-plan">FamilyCare Plus</span></div>
+    <div class="kv-pair"><span class="k">Policy ID</span><span class="v" id="ins-policy-id">FCP-2026-1001</span></div>
+    <div class="kv-pair"><span class="k">Coverage</span><span class="v" id="ins-coverage">01 Jan 2026 &mdash; 31 Dec 2026</span></div>
+  </div>
+  <div class="status-bar mt-2"><i data-lucide="check-circle" class="text-emerald"></i> ACTIVE</div>
+  <div class="kv-grid mt-2">
+    <div class="kv-pair"><span class="k">Admission Date</span><span class="v" id="ins-service-date">10 Aug 2026</span></div>
+    <div class="kv-pair"><span class="k">Coverage Period</span><span class="v text-emerald">VALID</span></div>
+  </div>
+</div>
+<div class="sheet-section">
+  <h4 class="section-title">Authorization</h4>
+  <div class="kv-grid">
+    <div class="kv-pair"><span class="k">Status</span><span class="v text-emerald" id="ins-auth-status">&#10003; OBTAINED</span></div>
+    <div class="kv-pair"><span class="k">Reference</span><span class="v" id="ins-auth-reference">AUTH-260810-4471</span></div>
+  </div>
+</div>
+<div class="sheet-section" id="benefit-validation-section">
+  <h4 class="section-title">Benefit Validation</h4>
+  <div id="benefit-covered-list"><!-- Populated by JS --></div>
+  <div id="exclusion-status-box" class="mt-2"></div>
+</div>
+<!-- Financial Coverage Section -->
+<div class="sheet-section financial-coverage-section" id="financial-coverage-section">
+  <h4 class="section-title financial-section-title"><i data-lucide="landmark"></i> FINANCIAL COVERAGE</h4>
+  <div class="financial-status-banner uncertain" id="fin-status-banner">
+    <div class="fin-status-inner">
+      <span class="fin-status-pill" id="fin-status-pill">UNCERTAIN</span>
+      <span class="fin-status-note" id="fin-status-note">Policy does not provide sufficient financial information</span>
+    </div>
+  </div>
+  <div class="financial-grid" id="financial-grid">
+    <div class="fin-card" id="finc-claim"><div class="fin-card-icon"><i data-lucide="file-text"></i></div><div class="fin-card-label">Claim Amount</div><div class="fin-card-value" id="fin-claim-amount">&mdash;</div><div class="fin-card-sub">Total billed</div></div>
+    <div class="fin-card fin-covered" id="finc-covered"><div class="fin-card-icon"><i data-lucide="shield-check"></i></div><div class="fin-card-label">Covered / Eligible</div><div class="fin-card-value" id="fin-covered-amount">NOT DETERMINABLE</div><div class="fin-card-sub">Policy-supported</div></div>
+    <div class="fin-card fin-noncovered" id="finc-noncov"><div class="fin-card-icon"><i data-lucide="shield-x"></i></div><div class="fin-card-label">Non-Covered Amount</div><div class="fin-card-value" id="fin-non-covered">NOT DETERMINABLE</div><div class="fin-card-sub">Exclusions / excess</div></div>
+    <div class="fin-card fin-insurer" id="finc-insurer"><div class="fin-card-icon"><i data-lucide="building-2"></i></div><div class="fin-card-label">Est. Insurer Responsibility</div><div class="fin-card-value" id="fin-insurer-resp">NOT DETERMINABLE</div><div class="fin-card-sub">After deductible</div></div>
+    <div class="fin-card fin-patient" id="finc-patient"><div class="fin-card-icon"><i data-lucide="user"></i></div><div class="fin-card-label">Patient Responsibility</div><div class="fin-card-value" id="fin-patient-resp">NOT DETERMINABLE</div><div class="fin-card-sub">Deductible / copay</div></div>
+    <div class="fin-card fin-pct" id="finc-pct"><div class="fin-card-icon"><i data-lucide="percent"></i></div><div class="fin-card-label">Coverage Percentage</div><div class="fin-card-value" id="fin-coverage-pct">NOT PROVIDED</div><div class="fin-card-sub">Of claim total</div></div>
+  </div>
+  <div class="fin-coverage-bar-wrap hidden" id="fin-bar-wrap">
+    <div class="fin-bar-labels"><span>Patient</span><span>Insurer</span></div>
+    <div class="fin-coverage-bar-track"><div class="fin-coverage-bar-fill" id="fin-bar-fill" style="width:0%"></div></div>
+    <div class="fin-bar-legend"><span id="fin-bar-label-patient">Patient: &mdash;</span><span id="fin-bar-label-insurer">Insurer: &mdash;</span></div>
+  </div>
+  <div class="fin-reconciliation" id="fin-reconciliation">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;"><div><i data-lucide="git-compare"></i><span class="fin-rec-label">Billing Reconciliation</span></div><span class="fin-rec-badge" id="fin-rec-val">&mdash;</span></div>
+    <div class="kv-grid">
+      <div class="kv-pair"><span class="k">Reported Total</span><span class="v" id="fin-rec-reported">&mdash;</span></div>
+      <div class="kv-pair"><span class="k">Calculated Total</span><span class="v" id="fin-rec-calculated">&mdash;</span></div>
+      <div class="kv-pair"><span class="k">Difference</span><span class="v" id="fin-rec-difference">&mdash;</span></div>
+    </div>
+  </div>
+  <div class="fin-policy-params" id="fin-policy-row"></div>
+  <div class="fin-reason-box hidden" id="fin-reason-box"><i data-lucide="info"></i><p id="fin-reason"></p></div>
+</div><!-- /FINANCIAL COVERAGE -->
+
+<div class="sheet-section"><h4 class="section-title">CLAIM VALIDATION</h4><div class="validation-grid" id="validation-grid"><!-- Populated by JS --></div></div>
+
+<!-- Insurance Review Summary Checklist -->
+<div class="sheet-section">
+  <h4 class="section-title">INSURANCE REVIEW SUMMARY</h4>
+  <div class="ins-dim-checklist" id="ins-dim-checklist">
+    <div class="ins-dim-row" id="ins-dim-policy"><span class="ins-dim-label">Policy</span><span class="ins-dim-badge ins-dim-pass" id="ins-dim-policy-badge">&#10003; PASS</span></div>
+    <div class="ins-dim-row" id="ins-dim-coverage"><span class="ins-dim-label">Coverage</span><span class="ins-dim-badge ins-dim-pass" id="ins-dim-coverage-badge">&#10003; PASS</span></div>
+    <div class="ins-dim-row" id="ins-dim-auth"><span class="ins-dim-label">Authorization</span><span class="ins-dim-badge ins-dim-pass" id="ins-dim-auth-badge">&#10003; PASS</span></div>
+    <div class="ins-dim-row" id="ins-dim-benefits"><span class="ins-dim-label">Benefits</span><span class="ins-dim-badge ins-dim-pass" id="ins-dim-benefits-badge">&#10003; SUPPORTED</span></div>
+    <div class="ins-dim-row" id="ins-dim-billing"><span class="ins-dim-label">Billing</span><span class="ins-dim-badge ins-dim-pass" id="ins-dim-billing-badge">&#10003; CONSISTENT</span></div>
+    <div class="ins-dim-row ins-dim-row-highlight" id="ins-dim-financial"><span class="ins-dim-label">Financial</span><span class="ins-dim-badge ins-dim-warn" id="ins-dim-financial-badge">&#9888; UNCERTAIN</span></div>
+  </div>
+</div>
+
+<!-- Final Recommendation -->
+<div class="sheet-section final-rec">
+  <h4 class="section-title">FINAL RECOMMENDATION</h4>
+  <div class="rec-banner rec-warning" id="final-rec-banner">HUMAN REVIEW REQUIRED</div>
+  <div class="rec-reason-block" id="rec-reason-block">
+    <div class="rec-reason-label">Reason:</div>
+    <p class="rec-reason" id="final-rec-reason">Policy financial terms are insufficient to determine exact insurer responsibility and patient responsibility.</p>
+  </div>
+  <button class="btn btn-primary mt-3" id="btn-open-human-review" onclick="openHumanReviewWorkspace()"><i data-lucide="external-link"></i> Open Human Review</button>
+</div>
+<div class="sheet-section hidden" id="rpt-detail-panels"><div id="rpt-insurance"></div></div>
+</div><!-- /.insurance-review-sheet -->
+</div><!-- /#res-view-insurance --><!-- CLINICAL SUB-TAB -->
+<div id="res-view-clinical" class="res-subview">
+<div class="dash-panel"><h3 class="panel-title">CLINICAL EXTRACTION</h3>
+  <div class="clinical-grid">
+    <div class="clinical-block"><div class="cb-header"><i data-lucide="activity" class="text-red"></i> Diagnoses</div><div class="tag-cloud" id="rpt-diagnoses"></div></div>
+    <div class="clinical-block"><div class="cb-header"><i data-lucide="thermometer" class="text-amber"></i> Symptoms</div><div class="tag-cloud" id="rpt-symptoms"></div></div>
+    <div class="clinical-block"><div class="cb-header"><i data-lucide="scissors" class="text-purple"></i> Procedures</div><div class="tag-cloud" id="rpt-procedures"></div></div>
+    <div class="clinical-block"><div class="cb-header"><i data-lucide="pill" class="text-emerald"></i> Medications</div><div class="tag-cloud" id="rpt-medications"></div></div>
+    <div class="clinical-block"><div class="cb-header"><i data-lucide="test-tube" class="text-cyan"></i> Lab Findings</div><div class="tag-cloud" id="rpt-labs"></div></div>
+    <div class="clinical-block"><div class="cb-header"><i data-lucide="heart-pulse" class="text-blue"></i> Vital Signs</div><div class="tag-cloud" id="rpt-vitals"></div></div>
+  </div>
+  <div class="section-divider"></div>
+  <div class="clinical-detail-section"><h4 class="section-title">CONFIRMED DIAGNOSES (with Evidence)</h4><div id="rpt-confirmed-diagnoses-detail"></div></div>
+  <div class="clinical-detail-section mt-3"><h4 class="section-title">NEGATED CONDITIONS (Excluded from Coding)</h4><div id="rpt-negated-conditions"></div></div>
+  <div class="clinical-detail-section mt-3"><h4 class="section-title">HISTORICAL / PMH CONDITIONS</h4><div id="rpt-historical-conditions"></div></div>
+  <div class="clinical-detail-section mt-3"><h4 class="section-title">STRUCTURED MEDICATIONS</h4><div id="rpt-medications-structured"></div></div>
+  <div class="clinical-detail-section mt-3"><h4 class="section-title">DOCUMENTATION QUALITY</h4><div id="rpt-doc-quality"></div></div>
+</div>
+</div>
+<!-- CODING SUB-TAB -->
+<div id="res-view-coding" class="res-subview">
+<div class="dash-panel"><h3 class="panel-title">MEDICAL CODING</h3>
+  <div class="coding-block"><div class="coding-block-header"><h4><i data-lucide="tag" class="text-red"></i> ICD-10 Diagnoses</h4><span class="source-badge">CDC FY2027</span></div><div id="rpt-icd10-codes" class="code-cards-grid"></div></div>
+  <div class="coding-block"><div class="coding-block-header"><h4><i data-lucide="stethoscope" class="text-blue"></i> CPT Procedures</h4><span class="source-badge">AMA CPT Standard</span></div><div id="rpt-cpt-codes" class="code-cards-grid"></div></div>
+  <div class="coding-block"><div class="coding-block-header"><h4><i data-lucide="package" class="text-purple"></i> HCPCS Services &amp; Supplies</h4><span class="source-badge">CMS HCPCS Level II</span></div><div id="rpt-hcpcs-codes" class="code-cards-grid"></div></div>
+  <div class="coding-block"><div class="coding-block-header"><h4><i data-lucide="shield-off" class="text-amber"></i> Negation Audit</h4></div><div id="rpt-negation-audit"></div></div>
+  <div class="coding-block"><div class="coding-block-header"><h4><i data-lucide="receipt" class="text-emerald"></i> Billing Validation</h4></div><div id="rpt-billing"></div></div>
+  <div class="coding-block"><div class="coding-block-header"><h4><i data-lucide="alert-octagon" class="text-rose"></i> Denial Risk Assessment</h4></div><div id="rpt-denial"></div></div>
+  <div class="coding-block hidden" id="rpt-errors-section"><div class="coding-block-header"><h4><i data-lucide="x-circle" class="text-rose"></i> Processing Errors</h4></div><div id="rpt-errors-list"></div></div>
+  <div style="margin-top:12px;padding:10px 14px;background:var(--bg-card);border-radius:8px;border:1px solid var(--border);">
+    <span style="font-size:0.77rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.5px;">Final Review Status</span>
+    <div style="margin-top:4px;"><span class="badge badge-amber" id="rpt-final-status">PENDING</span></div>
+  </div>
+</div>
+</div>
+</div><!-- /.result-content -->
+</div><!-- /#report-card -->
+</section>
+<!-- 4. QUEUE -->
+<section id="view-queue" class="tab-view"><div class="dash-panel"><h3 class="panel-title">PROCESSING QUEUE</h3><p style="color:var(--text-muted);font-size:0.85rem;">No claims currently in queue.</p></div></section>
+<!-- 5. RESULT -->
+<section id="view-result" class="tab-view"><div class="dash-panel"><h3 class="panel-title">ANALYSIS RESULT</h3><p style="color:var(--text-muted);font-size:0.85rem;">Please analyze a claim to see results here.</p></div></section><!-- 6. HUMAN REVIEW WORKSPACE -->
+<section id="view-human-review" class="tab-view">
+<div class="hr-workspace">
+  <div class="hr-queue-panel">
+    <div class="hr-queue-header"><h3>Review Queue</h3>
+      <div class="hr-filter-bar">
+        <button class="hr-filter-btn active" onclick="filterQueue(this,'all')">All</button>
+        <button class="hr-filter-btn" onclick="filterQueue(this,'pending')">Pending</button>
+        <button class="hr-filter-btn" onclick="filterQueue(this,'approved')">Approved</button>
+        <button class="hr-filter-btn" onclick="filterQueue(this,'rejected')">Rejected</button>
+      </div>
+    </div>
+    <div class="hr-counts-bar">
+      <div class="hr-count-chip chip-approved"><span id="hr-count-approved">0</span> Approved</div>
+      <div class="hr-count-chip chip-pending"><span id="hr-count-pending">1</span> Pending</div>
+      <div class="hr-count-chip chip-rejected"><span id="hr-count-rejected">0</span> Rejected</div>
+      <div class="hr-count-chip chip-edited"><span id="hr-count-edited">0</span> Edited</div>
+    </div>
+    <div class="hr-claims-list" id="hr-claims-list">
+      <div class="hr-claim-card" data-status="pending" data-case-id="CASE-DEMO-001" onclick="selectHRClaim(this,'CASE-DEMO-001','SYN-PAT-0001','Community-acquired pneumonia','J18.9','pending')">
+        <div class="hrc-top"><span class="hrc-id">CASE-DEMO-001</span><span class="hrc-badge badge-pending">PENDING</span></div>
+        <div class="hrc-patient">SYN-PAT-0001</div>
+        <div class="hrc-dx">Community-acquired pneumonia</div>
+        <div class="hrc-code">ICD-10: J18.9</div>
+      </div>
+    </div>
+    <div class="hr-queue-actions"><button class="btn btn-outline btn-sm" onclick="loadHRQueue()"><i data-lucide="refresh-cw"></i> Refresh Queue</button></div>
+  </div>
+  <div class="hr-review-panel">
+    <div class="hr-rpt-header">
+      <div class="hr-rpt-meta">
+        <span id="hr-rpt-case-id" class="hr-rpt-case-id">CASE-DEMO-001</span>
+        <span id="hr-rpt-patient" class="hr-rpt-detail">Patient: SYN-PAT-0001</span>
+        <span id="hr-rpt-date" class="hr-rpt-detail">Date: &mdash;</span>
+        <span id="hr-rpt-provider" class="hr-rpt-detail">Provider: Not found in document</span>
+      </div>
+      <span class="hr-rpt-status-badge" id="hr-rpt-status-badge">PENDING REVIEW</span>
+    </div>
+    <div class="hr-section">
+      <div class="hr-section-title"><i data-lucide="bot"></i> AI Agent Recommendation</div>
+      <div class="hr-ai-rec-grid">
+        <div class="hr-ai-decision" id="hr-ai-decision">NEEDS REVIEW</div>
+        <div class="hr-ai-reason" id="hr-ai-reason">Reviewer verification required for primary ICD-10 code.</div>
+        <div class="hr-ai-meta-row">
+          <div class="hr-ai-meta-item"><span class="hr-meta-label">OCR Confidence</span><span id="hr-ai-conf">95%</span></div>
+          <div class="hr-ai-meta-item"><span class="hr-meta-label">Denial Risk</span><span id="hr-ai-risk">LOW</span></div>
+          <div class="hr-ai-meta-item"><span class="hr-meta-label">Validation Completeness Score</span><span id="hr-ai-score">&mdash;</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hr-section">
+      <div class="hr-section-title"><i data-lucide="tag"></i> Extracted Codes</div>
+      <div class="hr-codes-grid">
+        <div class="hr-code-block"><div class="hr-code-label">ICD-10</div><div class="hr-code-val" id="hr-icd10-code">J18.9</div><div class="hr-code-desc" id="hr-icd10-desc">Pneumonia, unspecified organism</div><div class="hr-code-conf" id="hr-icd10-conf">Confidence: 91%</div></div>
+        <div class="hr-code-block"><div class="hr-code-label">CPT</div><div class="hr-code-val" id="hr-cpt-code">99285</div><div class="hr-code-desc" id="hr-cpt-desc">Emergency dept visit, high complexity</div><div class="hr-code-conf" id="hr-cpt-conf">Confidence: 87%</div></div>
+        <div class="hr-code-block"><div class="hr-code-label">HCPCS</div><div class="hr-code-val" id="hr-hcpcs-code">&mdash;</div><div class="hr-code-desc" id="hr-hcpcs-desc">&mdash;</div><div class="hr-code-conf" id="hr-hcpcs-conf">&mdash;</div></div>
+      </div>
+    </div>
+    <div class="hr-section">
+      <div class="hr-section-title"><i data-lucide="activity"></i> Clinical Information</div>
+      <div class="hr-clinical-row"><span class="hr-cl-label">Diagnoses</span><div id="hr-cl-diagnoses" class="tag-cloud"></div></div>
+      <div class="hr-clinical-row"><span class="hr-cl-label">Symptoms</span><div id="hr-cl-symptoms" class="tag-cloud"></div></div>
+      <div class="hr-clinical-row"><span class="hr-cl-label">Procedures</span><div id="hr-cl-procedures" class="tag-cloud"></div></div>
+    </div>
+    <div class="hr-section">
+      <div class="hr-section-title"><i data-lucide="shield"></i> Insurance &amp; Billing Validation</div>
+      <div class="hr-checklist">
+        <div class="hr-check-item"><span class="hr-chk-icon emerald">&#10003;</span><span id="hr-chk-policy">Policy: ACTIVE</span></div>
+        <div class="hr-check-item"><span class="hr-chk-icon emerald">&#10003;</span><span id="hr-chk-coverage">Coverage: POTENTIALLY COVERED</span></div>
+        <div class="hr-check-item"><span class="hr-chk-icon emerald">&#10003;</span><span id="hr-chk-auth">Auth: APPROVED</span></div>
+        <div class="hr-check-item"><span class="hr-chk-icon emerald">&#10003;</span><span id="hr-chk-doc">Docs: COMPLETE</span></div>
+        <div class="hr-check-item"><span class="hr-chk-icon emerald">&#10003;</span><span id="hr-chk-coding">Coding: CONSISTENT</span></div>
+        <div class="hr-check-item"><span class="hr-chk-icon emerald">&#10003;</span><span id="hr-chk-med-nec">Medical Necessity Supported</span></div>
+      </div>
+    </div>
+    <div class="hr-section">
+      <div class="hr-section-title"><i data-lucide="user-check"></i> Reviewer Adjudication</div>
+      <div class="hr-form">
+        <div class="hr-reviewer-id"><label>Reviewer ID</label><input type="text" id="hr-reviewer-id" class="input-field" value="REV_DOCTOR_01" readonly></div>
+        <div><label>Verified ICD-10 Code</label><input type="text" id="rpt-hr-code" class="input-field" placeholder="ICD-10 Code"></div>
+        <div><label>Review Rationale / Clinical Notes</label><textarea id="rpt-hr-comments" class="input-field" rows="3" placeholder="Enter clinical rationale, supporting evidence, or justification for decision..."></textarea></div>
+        <div class="hr-action-buttons">
+          <button class="btn btn-emerald" id="btn-hr-approve"><i data-lucide="check-circle"></i> Approve</button>
+          <button class="btn btn-amber" id="btn-hr-modify"><i data-lucide="edit"></i> Edit &amp; Approve</button>
+          <button class="btn btn-rose" id="btn-hr-reject"><i data-lucide="x-circle"></i> Reject</button>
+        </div>
+      </div>
+    </div>
+    <div class="hr-final-section">
+      <div class="hr-section-title"><i data-lucide="gavel"></i> Decision</div>
+      <span id="rpt-final-decision" class="hr-final-badge badge-pending-review">PENDING HUMAN REVIEW</span>
+      <button class="btn btn-outline btn-sm ml-3" onclick="printHRReport()"><i data-lucide="printer"></i> Print Report</button>
+    </div>
+  </div>
+</div>
+</section>
+<!-- 7. AUDIT -->
+<section id="view-audit" class="tab-view">
+<div class="dash-panel"><h3 class="panel-title">AUDIT TRAIL</h3>
+  <p style="font-size:0.8rem;color:var(--text-secondary);margin-top:2px;">Immutable ledger of all multi-agent actions, decisions, and reviewer overrides</p>
+  <table class="data-table mt-4"><thead><tr><th>Timestamp</th><th>Agent</th><th>Action</th><th>Reference</th><th>Outcome</th></tr></thead>
+  <tbody id="audit-table-body"><tr><td colspan="5" style="text-align:center;color:var(--text-muted)">No audit logs yet.</td></tr></tbody></table>
+</div>
+</section>
+<!-- 8. REPORTS -->
+<section id="view-reports" class="tab-view">
+<div class="dash-panel"><h3 class="panel-title">ANALYTICS &amp; REPORTS</h3>
+  <div class="stats-grid mt-4">
+    <div class="stat-card"><div class="stat-icon"><i data-lucide="trending-up"></i></div><div class="stat-body"><div class="stat-value" id="rpt-approval-rate">—</div><div class="stat-label">Approval Rate</div></div></div>
+    <div class="stat-card"><div class="stat-icon text-amber"><i data-lucide="file-text"></i></div><div class="stat-body"><div class="stat-value" id="rpt-total-claims">—</div><div class="stat-label">Total Claims Processed</div></div></div>
+    <div class="stat-card"><div class="stat-icon text-emerald"><i data-lucide="shield-check"></i></div><div class="stat-body"><div class="stat-value" id="rpt-approved-count">—</div><div class="stat-label">Approved</div></div></div>
+    <div class="stat-card"><div class="stat-icon text-rose"><i data-lucide="alert-octagon"></i></div><div class="stat-body"><div class="stat-value" id="rpt-avg-denial">—</div><div class="stat-label">Avg Denial Risk</div></div></div>
+  </div>
+  <div style="margin-top:14px;padding:12px 14px;background:var(--bg-card);border-radius:8px;border:1px solid var(--border);">
+    <div style="font-size:0.77rem;color:var(--text-muted);margin-bottom:8px;">HUMAN REVIEW ACTIVITY</div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap;">
+      <span style="font-size:0.85rem;">📋 Pending Review: <strong id="rpt-review-count">—</strong></span>
+      <span style="font-size:0.85rem;">📊 Audit Events: <strong id="rpt-audit-count">—</strong></span>
+      <span style="font-size:0.85rem;">✓ Human Reviewed: <strong id="rpt-human-reviewed">—</strong></span>
+    </div>
+  </div>
+  <div style="font-size:0.72rem;color:var(--text-muted);margin-top:8px;" id="rpt-stats-updated"></div>
+</div>
+</section>
+<!-- 9. SETTINGS -->
+<section id="view-settings" class="tab-view"><div class="dash-panel"><h3 class="panel-title">SETTINGS</h3><p style="color:var(--text-muted);font-size:0.85rem;">System configuration and preferences.</p></div></section>
+</main>
+</div><!-- /.app-layout -->
+<!-- Evidence Drawer -->
+<div class="evidence-drawer-overlay" id="evidence-drawer-overlay"></div>
+<div class="evidence-drawer" id="evidence-drawer">
+  <div class="drawer-header"><h4>Evidence &amp; Rationale</h4><button class="drawer-close" onclick="closeEvidenceDrawer()"><i data-lucide="x"></i></button></div>
+  <div class="drawer-content" id="drawer-content"><!-- Populated by JS --></div>
+</div>
+<script src="/static/app.js?v=12"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_012
+Patient ID: PAT_012
+Patient Name: Laura Lewis (SYNTHETIC)
+Age: 48 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Progressive fatigue, pallor, exertional dyspnea for 3 weeks.
+
+LABORATORY & IMAGING FINDINGS:
+Hemoglobin 8.2 g/dL (Low), Serum Ferritin 12 ng/mL (Low).
+
+DIAGNOSIS:
+Anemia, unspecified
+
+PROCEDURES & INTERVENTIONS:
+Complete Blood Count (CBC), Iron profile panel
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Ferrous Sulfate 325mg PO BID
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Marked reduction in hemoglobin (8.2 g/dL) and depleted serum ferritin.

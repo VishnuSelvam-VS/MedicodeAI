@@ -1,0 +1,27 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_017",
+  "patient_id": "PAT_017",
+  "patient_name": "Christopher King (SYNTHETIC)",
+  "age": 42,
+  "gender": "Male",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "Severe acute left flank pain radiating to groin, hematuria.",
+  "history_of_present_illness": "Severe acute left flank pain radiating to groin, hematuria.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with severe acute left flank pain radiating to groin, hematuria.",
+  "laboratory_results": "Non-contrast CT confirms 4mm calculus in left proximal ureter. Urinalysis RBC +++.",
+  "imaging_results": "Non-contrast CT confirms 4mm calculus in left proximal ureter. Urinalysis RBC +++.",
+  "diagnosis": "Kidney stone",
+  "procedures": [
+    "CT Abdomen Pelvis non-contrast"
+  ],
+  "medications": [
+    "Tamsulosin 0.4mg PO",
+    "Ketorolac 30mg IV"
+  ],
+  "treatment": "CT Abdomen Pelvis non-contrast, Tamsulosin 0.4mg PO, Ketorolac 30mg IV",
+  "physician_notes": "Clinical assessment supports Kidney stone.",
+  "supporting_evidence": "CT identification of 4mm ureteral calculus with severe colicky flank pain."
+}

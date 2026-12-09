@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_009
+Patient ID: PAT_009
+Patient Name: James Harris (SYNTHETIC)
+Age: 31 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Throbbing unilateral headache, nausea, photophobia lasting 12 hours.
+
+LABORATORY & IMAGING FINDINGS:
+CT Head normal with no hemorrhage or space-occupying lesion.
+
+DIAGNOSIS:
+Migraine, unspecified
+
+PROCEDURES & INTERVENTIONS:
+Neurological evaluation, CT Head non-contrast
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Sumatriptan 50mg PO, Paracetamol 500mg
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Unilateral pulsatile headache with photophobia and normal CT scan.

@@ -1,0 +1,784 @@
+[
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_001",
+    "case_id": "CASE_001",
+    "patient_id": "PAT_001",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Dengue fever"
+    ],
+    "procedure_codes": [
+      "Intravenous fluid resuscitation",
+      "Complete blood count monitoring"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 320,
+      "procedure": 450,
+      "medication": 180
+    },
+    "total_billed_amount": 1100,
+    "patient_responsibility": 220.0,
+    "insurance_amount": 880.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_002",
+    "case_id": "CASE_002",
+    "patient_id": "PAT_002",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Type 2 diabetes mellitus without complications"
+    ],
+    "procedure_codes": [
+      "Fasting blood glucose panel",
+      "HbA1c assay"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 250,
+      "procedure": 200,
+      "medication": 120
+    },
+    "total_billed_amount": 720,
+    "patient_responsibility": 144.0,
+    "insurance_amount": 576.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_003",
+    "case_id": "CASE_003",
+    "patient_id": "PAT_003",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Essential primary hypertension"
+    ],
+    "procedure_codes": [
+      "12-lead Electrocardiogram (ECG)",
+      "Blood pressure monitoring"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 140,
+      "procedure": 180,
+      "medication": 90
+    },
+    "total_billed_amount": 560,
+    "patient_responsibility": 112.0,
+    "insurance_amount": 448.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_004",
+    "case_id": "CASE_004",
+    "patient_id": "PAT_004",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Pneumonia, unspecified organism"
+    ],
+    "procedure_codes": [
+      "Chest X-ray 2 views",
+      "Sputum culture"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 290,
+      "procedure": 550,
+      "medication": 340
+    },
+    "total_billed_amount": 1330,
+    "patient_responsibility": 266.0,
+    "insurance_amount": 1064.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_005",
+    "case_id": "CASE_005",
+    "patient_id": "PAT_005",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Unspecified asthma, uncomplicated"
+    ],
+    "procedure_codes": [
+      "Spirometry pulmonary function test",
+      "Nebulizer therapy"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 110,
+      "procedure": 320,
+      "medication": 150
+    },
+    "total_billed_amount": 730,
+    "patient_responsibility": 146.0,
+    "insurance_amount": 584.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_006",
+    "case_id": "CASE_006",
+    "patient_id": "PAT_006",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Fracture of right radius"
+    ],
+    "procedure_codes": [
+      "Open reduction internal fixation (ORIF) right radius",
+      "Wrist Radiograph"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 400,
+      "procedure": 2800,
+      "medication": 210
+    },
+    "total_billed_amount": 3560,
+    "patient_responsibility": 712.0,
+    "insurance_amount": 2848.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_007",
+    "case_id": "CASE_007",
+    "patient_id": "PAT_007",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Unspecified acute appendicitis"
+    ],
+    "procedure_codes": [
+      "Laparoscopic appendectomy",
+      "Ultrasound abdomen"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 380,
+      "procedure": 4500,
+      "medication": 420
+    },
+    "total_billed_amount": 5450,
+    "patient_responsibility": 1090.0,
+    "insurance_amount": 4360.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_008",
+    "case_id": "CASE_008",
+    "patient_id": "PAT_008",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Urinary tract infection, site not specified"
+    ],
+    "procedure_codes": [
+      "Urine dipstick analysis",
+      "Urine culture and sensitivity"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 160,
+      "procedure": 150,
+      "medication": 85
+    },
+    "total_billed_amount": 545,
+    "patient_responsibility": 109.0,
+    "insurance_amount": 436.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_009",
+    "case_id": "CASE_009",
+    "patient_id": "PAT_009",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Migraine, unspecified"
+    ],
+    "procedure_codes": [
+      "Neurological evaluation",
+      "CT Head non-contrast"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 120,
+      "procedure": 650,
+      "medication": 140
+    },
+    "total_billed_amount": 1060,
+    "patient_responsibility": 212.0,
+    "insurance_amount": 848.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_010",
+    "case_id": "CASE_010",
+    "patient_id": "PAT_010",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Gastritis, unspecified"
+    ],
+    "procedure_codes": [
+      "Upper gastrointestinal endoscopy"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 220,
+      "procedure": 1200,
+      "medication": 160
+    },
+    "total_billed_amount": 1730,
+    "patient_responsibility": 346.0,
+    "insurance_amount": 1384.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_011",
+    "case_id": "CASE_011",
+    "patient_id": "PAT_011",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Influenza"
+    ],
+    "procedure_codes": [
+      "Rapid influenza swab test"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 150,
+      "procedure": 140,
+      "medication": 180
+    },
+    "total_billed_amount": 620,
+    "patient_responsibility": 124.0,
+    "insurance_amount": 496.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_012",
+    "case_id": "CASE_012",
+    "patient_id": "PAT_012",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Anemia, unspecified"
+    ],
+    "procedure_codes": [
+      "Complete Blood Count (CBC)",
+      "Iron profile panel"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 280,
+      "procedure": 160,
+      "medication": 60
+    },
+    "total_billed_amount": 650,
+    "patient_responsibility": 130.0,
+    "insurance_amount": 520.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_013",
+    "case_id": "CASE_013",
+    "patient_id": "PAT_013",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "GERD"
+    ],
+    "procedure_codes": [
+      "Esophagogram Barium swallow"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 180,
+      "procedure": 420,
+      "medication": 110
+    },
+    "total_billed_amount": 860,
+    "patient_responsibility": 172.0,
+    "insurance_amount": 688.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_014",
+    "case_id": "CASE_014",
+    "patient_id": "PAT_014",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Osteoarthritis"
+    ],
+    "procedure_codes": [
+      "Knee X-ray bilateral weight-bearing"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 130,
+      "procedure": 380,
+      "medication": 70
+    },
+    "total_billed_amount": 730,
+    "patient_responsibility": 146.0,
+    "insurance_amount": 584.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_015",
+    "case_id": "CASE_015",
+    "patient_id": "PAT_015",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Acute bronchitis"
+    ],
+    "procedure_codes": [
+      "Chest examination",
+      "Pulse oximetry"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 90,
+      "procedure": 150,
+      "medication": 85
+    },
+    "total_billed_amount": 475,
+    "patient_responsibility": 95.0,
+    "insurance_amount": 380.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_016",
+    "case_id": "CASE_016",
+    "patient_id": "PAT_016",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Sinusitis"
+    ],
+    "procedure_codes": [
+      "Nasal endoscopy diagnostic"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 110,
+      "procedure": 290,
+      "medication": 140
+    },
+    "total_billed_amount": 690,
+    "patient_responsibility": 138.0,
+    "insurance_amount": 552.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_017",
+    "case_id": "CASE_017",
+    "patient_id": "PAT_017",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Kidney stone"
+    ],
+    "procedure_codes": [
+      "CT Abdomen Pelvis non-contrast"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 240,
+      "procedure": 1400,
+      "medication": 190
+    },
+    "total_billed_amount": 1980,
+    "patient_responsibility": 396.0,
+    "insurance_amount": 1584.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_018",
+    "case_id": "CASE_018",
+    "patient_id": "PAT_018",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Low back pain"
+    ],
+    "procedure_codes": [
+      "Lumbar spine X-ray 2 views",
+      "Physical therapy evaluation"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 140,
+      "procedure": 310,
+      "medication": 65
+    },
+    "total_billed_amount": 665,
+    "patient_responsibility": 133.0,
+    "insurance_amount": 532.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_019",
+    "case_id": "CASE_019",
+    "patient_id": "PAT_019",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Otitis media"
+    ],
+    "procedure_codes": [
+      "Otoscopic examination"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 70,
+      "procedure": 130,
+      "medication": 55
+    },
+    "total_billed_amount": 405,
+    "patient_responsibility": 81.0,
+    "insurance_amount": 324.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_020",
+    "case_id": "CASE_020",
+    "patient_id": "PAT_020",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Gastroenteritis"
+    ],
+    "procedure_codes": [
+      "Oral rehydration protocol"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 150,
+      "procedure": 210,
+      "medication": 95
+    },
+    "total_billed_amount": 605,
+    "patient_responsibility": 121.0,
+    "insurance_amount": 484.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_021",
+    "case_id": "CASE_021",
+    "patient_id": "PAT_021",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Dengue fever"
+    ],
+    "procedure_codes": [
+      "IV Fluid protocol"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 280,
+      "procedure": 400,
+      "medication": 150
+    },
+    "total_billed_amount": 980,
+    "patient_responsibility": 196.0,
+    "insurance_amount": 784.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_022",
+    "case_id": "CASE_022",
+    "patient_id": "PAT_022",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "General physical exam"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 120,
+      "procedure": 150,
+      "medication": 40
+    },
+    "total_billed_amount": 460,
+    "patient_responsibility": 92.0,
+    "insurance_amount": 368.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_023",
+    "case_id": "CASE_023",
+    "patient_id": "PAT_023",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_BRONZE_03",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Pneumonia"
+    ],
+    "procedure_codes": [],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 0,
+      "procedure": 300,
+      "medication": 0
+    },
+    "total_billed_amount": 450,
+    "patient_responsibility": 90.0,
+    "insurance_amount": 360.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_024",
+    "case_id": "CASE_024",
+    "patient_id": "PAT_024",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Fracture of right radius"
+    ],
+    "procedure_codes": [],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 200,
+      "procedure": 2500,
+      "medication": 80
+    },
+    "total_billed_amount": 2930,
+    "patient_responsibility": 586.0,
+    "insurance_amount": 2344.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_025",
+    "case_id": "CASE_025",
+    "patient_id": "PAT_025",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Hypertension"
+    ],
+    "procedure_codes": [
+      "ECG"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 140,
+      "procedure": 250,
+      "medication": 90
+    },
+    "total_billed_amount": 630,
+    "patient_responsibility": 126.0,
+    "insurance_amount": 504.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_026",
+    "case_id": "CASE_026",
+    "patient_id": "PAT_026",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Essential primary hypertension"
+    ],
+    "procedure_codes": [
+      "Laparoscopic appendectomy"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 250,
+      "procedure": 4200,
+      "medication": 300
+    },
+    "total_billed_amount": 4900,
+    "patient_responsibility": 980.0,
+    "insurance_amount": 3920.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_027",
+    "case_id": "CASE_027",
+    "patient_id": "PAT_027",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_EXPIRED_99",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Gastritis, unspecified"
+    ],
+    "procedure_codes": [
+      "Endoscopy"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 200,
+      "procedure": 1100,
+      "medication": 140
+    },
+    "total_billed_amount": 1590,
+    "patient_responsibility": 318.0,
+    "insurance_amount": 1272.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_028",
+    "case_id": "CASE_028",
+    "patient_id": "PAT_028",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_BRONZE_03",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Unspecified illness"
+    ],
+    "procedure_codes": [],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 900,
+      "procedure": 5000,
+      "medication": 800
+    },
+    "total_billed_amount": 6850,
+    "patient_responsibility": 1370.0,
+    "insurance_amount": 5480.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_029",
+    "case_id": "CASE_029",
+    "patient_id": "PAT_029",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_GOLD_01",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Dengue fever"
+    ],
+    "procedure_codes": [
+      "Intravenous fluid resuscitation"
+    ],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 320,
+      "procedure": 450,
+      "medication": 180
+    },
+    "total_billed_amount": 1100,
+    "patient_responsibility": 220.0,
+    "insurance_amount": 880.0
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "claim_id": "CLM_CASE_030",
+    "case_id": "CASE_030",
+    "patient_id": "PAT_030",
+    "provider_id": "PROV_METRO_HOSPITAL",
+    "provider_name": "Metro General Health System (SYNTHETIC)",
+    "insurance_provider": "Apex Health Plan (SYNTHETIC)",
+    "policy_id": "POL_SILVER_02",
+    "date_of_service": "2026-09-25",
+    "diagnosis_codes": [
+      "Unspecified asthma, uncomplicated"
+    ],
+    "procedure_codes": [],
+    "charges": {
+      "consultation": 150,
+      "laboratory": 0,
+      "procedure": 0,
+      "medication": 0
+    },
+    "total_billed_amount": 150,
+    "patient_responsibility": 30.0,
+    "insurance_amount": 120.0
+  }
+]

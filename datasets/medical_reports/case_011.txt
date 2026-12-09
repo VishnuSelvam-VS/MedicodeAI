@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_011
+Patient ID: PAT_011
+Patient Name: Daniel Clark (SYNTHETIC)
+Age: 26 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Sudden onset high fever, severe myalgia, dry cough, sore throat.
+
+LABORATORY & IMAGING FINDINGS:
+Rapid Influenza A swab test POSITIVE.
+
+DIAGNOSIS:
+Influenza
+
+PROCEDURES & INTERVENTIONS:
+Rapid influenza swab test
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Oseltamivir 75mg PO BID, Paracetamol 500mg
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Positive rapid antigen swab for Influenza A.

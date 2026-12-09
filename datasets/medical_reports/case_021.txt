@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_021
+Patient ID: PAT_021
+Patient Name: Brian Adams (SYNTHETIC)
+Age: 30 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+High fever, chills, severe retro-orbital headache.
+
+LABORATORY & IMAGING FINDINGS:
+Positive NS1 antigen test. Platelets 75,000/mcL.
+
+DIAGNOSIS:
+Dengue fever
+
+PROCEDURES & INTERVENTIONS:
+IV Fluid protocol
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Paracetamol 500mg
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Positive Dengue NS1 test with documented high fever.

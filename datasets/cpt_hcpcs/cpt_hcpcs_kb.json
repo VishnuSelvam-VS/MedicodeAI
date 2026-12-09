@@ -1,0 +1,126 @@
+{
+  "notice": "SYNTHETIC / DEMO CPT AND HCPCS KNOWLEDGE BASE FOR ACADEMIC EVALUATION",
+  "cpt_codes": [
+    {
+      "code": "44950",
+      "procedure": "appendectomy",
+      "description": "Appendectomy; laparoscopic or open procedure",
+      "category": "Surgery (Digestive System)",
+      "demo_flag": true
+    },
+    {
+      "code": "47562",
+      "procedure": "cholecystectomy",
+      "description": "Laparoscopy, surgical; cholecystectomy",
+      "category": "Surgery (Digestive System)",
+      "demo_flag": true
+    },
+    {
+      "code": "71046",
+      "procedure": "chest x-ray",
+      "description": "Radiologic examination, chest; 2 views",
+      "category": "Radiology (Diagnostic)",
+      "demo_flag": true
+    },
+    {
+      "code": "74177",
+      "procedure": "ct abdomen",
+      "description": "Computed tomography, abdomen and pelvis; with contrast material",
+      "category": "Radiology (Diagnostic)",
+      "demo_flag": true
+    },
+    {
+      "code": "70450",
+      "procedure": "ct head",
+      "description": "Computed tomography, head or brain; without contrast material",
+      "category": "Radiology (Diagnostic)",
+      "demo_flag": true
+    },
+    {
+      "code": "70551",
+      "procedure": "mri brain",
+      "description": "Magnetic resonance imaging, brain; without contrast",
+      "category": "Radiology (Diagnostic)",
+      "demo_flag": true
+    },
+    {
+      "code": "76700",
+      "procedure": "ultrasound abdomen",
+      "description": "Ultrasound, abdominal, real time with image documentation; complete",
+      "category": "Radiology (Diagnostic)",
+      "demo_flag": true
+    },
+    {
+      "code": "93306",
+      "procedure": "echocardiogram",
+      "description": "Echocardiography, transthoracic, real-time with image documentation",
+      "category": "Cardiology",
+      "demo_flag": true
+    },
+    {
+      "code": "90935",
+      "procedure": "dialysis",
+      "description": "Hemodialysis procedure with single evaluation",
+      "category": "Medicine (Nephrology)",
+      "demo_flag": true
+    },
+    {
+      "code": "45378",
+      "procedure": "colonoscopy",
+      "description": "Colonoscopy, flexible; diagnostic",
+      "category": "Gastroenterology",
+      "demo_flag": true
+    },
+    {
+      "code": "43235",
+      "procedure": "endoscopy",
+      "description": "Upper gastrointestinal endoscopy; diagnostic",
+      "category": "Gastroenterology",
+      "demo_flag": true
+    },
+    {
+      "code": "25607",
+      "procedure": "orif",
+      "description": "Open treatment of distal radial extra-articular or intra-articular fracture",
+      "category": "Orthopedic Surgery",
+      "demo_flag": true
+    },
+    {
+      "code": "99214",
+      "procedure": "outpatient visit",
+      "description": "Office or other outpatient visit for evaluation and management, level 4",
+      "category": "Evaluation & Management",
+      "demo_flag": true
+    }
+  ],
+  "hcpcs_codes": [
+    {
+      "code": "J7613",
+      "procedure": "salbutamol",
+      "description": "Albuterol, inhalation solution, FDA approved final product, unit dose 1 mg",
+      "category": "Medication (Respiratory)",
+      "demo_flag": true
+    },
+    {
+      "code": "J0696",
+      "procedure": "ceftriaxone",
+      "description": "Injection, ceftriaxone sodium, per 250 mg",
+      "category": "Medication (Antibiotic)",
+      "demo_flag": true
+    },
+    {
+      "code": "J0131",
+      "procedure": "paracetamol",
+      "description": "Injection, acetaminophen, 10 mg",
+      "category": "Medication (Analgesic)",
+      "demo_flag": true
+    },
+    {
+      "code": "E0424",
+      "procedure": "oxygen",
+      "description": "Stationary compressed gaseous oxygen system",
+      "category": "Durable Medical Equipment",
+      "demo_flag": true
+    }
+  ]
+}

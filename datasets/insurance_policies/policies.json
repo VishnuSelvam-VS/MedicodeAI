@@ -1,0 +1,184 @@
+[
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "policy_id": "POL_GOLD_01",
+    "insurance_provider": "Apex Health Plan (Gold Comprehensive)",
+    "policy_type": "Comprehensive Inpatient & Outpatient",
+    "coverage_start": "2025-01-01",
+    "coverage_end": "2026-12-31",
+    "covered_services": [
+      "Dengue fever",
+      "Type 2 diabetes",
+      "Pneumonia",
+      "Radius Fracture",
+      "Acute Appendicitis",
+      "Gastritis",
+      "Kidney stone",
+      "Osteoarthritis",
+      "Inpatient hospitalization",
+      "Emergency services",
+      "Outpatient consultations",
+      "Diagnostic laboratory tests",
+      "Radiology and imaging"
+    ],
+    "exclusions": [
+      "Cosmetic procedures",
+      "Experimental therapies",
+      "Non-prescribed elective surgery"
+    ],
+    "requires_prior_authorization": false,
+    "waiting_period": null,
+    "deductible": 500,
+    "claim_submission_window_days": 180,
+    "documentation_required": [
+      "Primary Diagnosis",
+      "Lab/Imaging Evidence",
+      "Procedure Note"
+    ],
+    "coverage_limit": 50000,
+    "remaining_coverage": 48200,
+    "benefits": [
+      "Inpatient room & board up to 30 days",
+      "ICU coverage up to 15 days",
+      "Surgical procedures covered in full",
+      "Diagnostic tests and laboratory covered",
+      "Pharmacy covered up to 80%"
+    ]
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "policy_id": "POL_SILVER_02",
+    "insurance_provider": "Apex Health Plan (Silver Standard)",
+    "policy_type": "Standard Outpatient & Emergency",
+    "coverage_start": "2025-03-01",
+    "coverage_end": "2026-02-28",
+    "covered_services": [
+      "Hypertension",
+      "Asthma",
+      "Urinary tract infection",
+      "Migraine",
+      "Influenza",
+      "Anemia",
+      "GERD",
+      "Acute bronchitis",
+      "Sinusitis",
+      "Low back pain",
+      "Otitis media",
+      "Gastroenteritis",
+      "Outpatient consultations",
+      "Diagnostic tests"
+    ],
+    "exclusions": [
+      "Elective cosmetic surgery",
+      "Inpatient hospitalization over 7 days without pre-authorization",
+      "Experimental treatments"
+    ],
+    "requires_prior_authorization": false,
+    "waiting_period": null,
+    "deductible": 1000,
+    "claim_submission_window_days": 90,
+    "documentation_required": [
+      "Primary Diagnosis",
+      "Prescription record"
+    ],
+    "coverage_limit": 25000,
+    "remaining_coverage": 22100,
+    "benefits": [
+      "Outpatient visits covered",
+      "Diagnostic laboratory covered up to 70%",
+      "Medications covered up to 60%",
+      "Emergency services covered"
+    ]
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "policy_id": "POL_BRONZE_03",
+    "insurance_provider": "Apex Health Plan (Bronze Basic)",
+    "policy_type": "Basic Emergency Coverage",
+    "coverage_start": "2025-06-01",
+    "coverage_end": "2026-05-31",
+    "covered_services": [
+      "Emergency care",
+      "Acute life-threatening conditions"
+    ],
+    "exclusions": [
+      "Non-emergency procedures",
+      "Elective hospitalization",
+      "Specialist outpatient visits without referral"
+    ],
+    "requires_prior_authorization": true,
+    "waiting_period": "90 days for planned hospitalization",
+    "deductible": 2500,
+    "claim_submission_window_days": 60,
+    "documentation_required": [
+      "Prior Authorization Approval",
+      "Physician Attestation"
+    ],
+    "coverage_limit": 10000,
+    "remaining_coverage": 1500,
+    "benefits": [
+      "Emergency room visits covered",
+      "Ambulance services covered",
+      "Acute hospitalization (up to 3 days) covered"
+    ]
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "policy_id": "POL_EXPIRED_99",
+    "insurance_provider": "Apex Health Plan (Expired Plan)",
+    "policy_type": "Expired Policy — No Coverage",
+    "coverage_start": "2024-01-01",
+    "coverage_end": "2024-12-31",
+    "covered_services": [],
+    "exclusions": [
+      "All services — policy expired"
+    ],
+    "requires_prior_authorization": true,
+    "waiting_period": null,
+    "deductible": 0,
+    "claim_submission_window_days": 0,
+    "documentation_required": [],
+    "coverage_limit": 0,
+    "remaining_coverage": 0,
+    "benefits": []
+  },
+  {
+    "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+    "policy_id": "POL_AUTH_REQUIRED",
+    "insurance_provider": "Apex Health Plan (Pre-Auth Required Plan)",
+    "policy_type": "Planned Hospitalization with Prior Authorization",
+    "coverage_start": "2025-05-27",
+    "coverage_end": "2026-05-27",
+    "covered_services": [
+      "Inpatient hospitalization",
+      "Planned surgical procedures",
+      "Pneumonia treatment",
+      "Dengue fever treatment",
+      "Diagnostic laboratory tests",
+      "Imaging and radiology"
+    ],
+    "exclusions": [
+      "Cosmetic procedures",
+      "Non-emergency admissions without prior authorization"
+    ],
+    "requires_prior_authorization": true,
+    "waiting_period": "30 days for planned hospitalization",
+    "deductible": 1000,
+    "claim_submission_window_days": 120,
+    "documentation_required": [
+      "Prior Authorization Approval",
+      "Primary Diagnosis",
+      "Lab/Imaging Evidence",
+      "Original Invoice",
+      "Physician Attestation"
+    ],
+    "coverage_limit": 30000,
+    "remaining_coverage": 28000,
+    "benefits": [
+      "Inpatient room & board up to 14 days",
+      "Surgical procedures covered up to 85%",
+      "Diagnostic tests covered up to 80%",
+      "Pharmacy covered up to 70%"
+    ]
+  }
+]

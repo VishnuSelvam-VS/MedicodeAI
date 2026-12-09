@@ -1,0 +1,22 @@
+{
+  "notice": "SYNTHETIC / DEMO DATA FOR ACADEMIC EVALUATION",
+  "case_id": "CASE_028",
+  "patient_id": "PAT_028",
+  "patient_name": "Kenneth Perez (SYNTHETIC)",
+  "age": 71,
+  "gender": "Male",
+  "date_of_service": "2026-09-25",
+  "chief_complaint": "Complex multi-symptom encounter with missing records.",
+  "history_of_present_illness": "Complex multi-symptom encounter with missing records.",
+  "medical_history": "No known drug allergies. Non-smoker.",
+  "vital_signs": "BP 120/80, HR 78, Temp 38.5C, SpO2 98%",
+  "physical_examination": "Patient presents with complex multi-symptom encounter with missing records.",
+  "laboratory_results": "No lab records.",
+  "imaging_results": "No lab records.",
+  "diagnosis": "Unspecified illness",
+  "procedures": [],
+  "medications": [],
+  "treatment": "",
+  "physician_notes": "Clinical assessment supports Unspecified illness.",
+  "supporting_evidence": "High denial risk indicators across missing fields and quality score."
+}

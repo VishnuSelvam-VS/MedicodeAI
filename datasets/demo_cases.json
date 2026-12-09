@@ -1,0 +1,72 @@
+[
+  {
+    "demo_id": "DEMO_1",
+    "name": "Dengue — Complete Valid Claim",
+    "case_id": "CASE_001",
+    "description": "Patient admitted with acute dengue fever, positive NS1 antigen, low platelets. Complete documentation and full policy coverage.",
+    "expected_result": {
+      "icd_code": "A90",
+      "icd_description": "Dengue fever [classical dengue]",
+      "doc_score": 94,
+      "billing_status": "VALID",
+      "denial_risk": "LOW (18%)",
+      "agent_decision": "PENDING_HUMAN_REVIEW"
+    }
+  },
+  {
+    "demo_id": "DEMO_2",
+    "name": "Diabetes — Complete Valid Claim",
+    "case_id": "CASE_002",
+    "description": "Patient with polyuria, elevated fasting blood sugar (195 mg/dL), HbA1c 8.8%. Full documentation and prescribed Metformin.",
+    "expected_result": {
+      "icd_code": "E11.9",
+      "icd_description": "Type 2 diabetes mellitus without complications",
+      "doc_score": 95,
+      "billing_status": "VALID",
+      "denial_risk": "LOW (15%)",
+      "agent_decision": "PENDING_HUMAN_REVIEW"
+    }
+  },
+  {
+    "demo_id": "DEMO_3",
+    "name": "Pneumonia — Missing Documentation",
+    "case_id": "CASE_023",
+    "description": "Patient diagnosed with pneumonia without attached chest X-ray or laboratory report.",
+    "expected_result": {
+      "icd_code": "J18.9",
+      "icd_description": "Pneumonia, unspecified organism",
+      "doc_score": 45,
+      "billing_status": "NEEDS_REVIEW",
+      "denial_risk": "MEDIUM (48%)",
+      "agent_decision": "REQUEST_INFORMATION"
+    }
+  },
+  {
+    "demo_id": "DEMO_4",
+    "name": "Fracture — Coding/Billing Mismatch Warning",
+    "case_id": "CASE_026",
+    "description": "Billed appendectomy procedure CPT 44950 without matching appendicitis diagnosis code.",
+    "expected_result": {
+      "icd_code": "I10",
+      "icd_description": "Essential primary hypertension",
+      "doc_score": 75,
+      "billing_status": "INVALID",
+      "denial_risk": "HIGH (72%)",
+      "agent_decision": "FLAG_RISK"
+    }
+  },
+  {
+    "demo_id": "DEMO_5",
+    "name": "Non-Covered / Expired Policy Claim",
+    "case_id": "CASE_027",
+    "description": "Gastritis treatment submitted under an expired policy (POL_EXPIRED_99).",
+    "expected_result": {
+      "icd_code": "K29.70",
+      "icd_description": "Gastritis, unspecified",
+      "doc_score": 90,
+      "billing_status": "INVALID",
+      "denial_risk": "HIGH (85%)",
+      "agent_decision": "FLAG_RISK"
+    }
+  }
+]

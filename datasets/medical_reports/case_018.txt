@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_018
+Patient ID: PAT_018
+Patient Name: Nancy Wright (SYNTHETIC)
+Age: 50 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Lower lumbar back ache after heavy lifting, no radicular symptoms.
+
+LABORATORY & IMAGING FINDINGS:
+X-ray shows mild age-appropriate lumbar spondylosis without fracture.
+
+DIAGNOSIS:
+Low back pain
+
+PROCEDURES & INTERVENTIONS:
+Lumbar spine X-ray 2 views, Physical therapy evaluation
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Naproxen 500mg PO BID
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Lumbar paraspinal muscle tenderness without neurological deficit.

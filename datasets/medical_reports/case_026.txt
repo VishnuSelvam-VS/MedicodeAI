@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_026
+Patient ID: PAT_026
+Patient Name: Ronald Mitchell (SYNTHETIC)
+Age: 27 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Elective procedure review.
+
+LABORATORY & IMAGING FINDINGS:
+Normal blood work.
+
+DIAGNOSIS:
+Essential primary hypertension
+
+PROCEDURES & INTERVENTIONS:
+Laparoscopic appendectomy
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Pain relief
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Billed appendectomy CPT 44950 without matching appendicitis diagnosis.

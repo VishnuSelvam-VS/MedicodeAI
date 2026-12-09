@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_003
+Patient ID: PAT_003
+Patient Name: Robert Johnson (SYNTHETIC)
+Age: 61 | Gender: Male
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Occasional occipital headache, routine blood pressure monitoring.
+
+LABORATORY & IMAGING FINDINGS:
+Blood pressure 158/96 mmHg, Serum creatinine 1.0 mg/dL.
+
+DIAGNOSIS:
+Essential primary hypertension
+
+PROCEDURES & INTERVENTIONS:
+12-lead Electrocardiogram (ECG), Blood pressure monitoring
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Amlodipine 5mg PO daily
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Consistently elevated resting blood pressure of 158/96 mmHg.

@@ -1,0 +1,24 @@
+[SYNTHETIC / DEMO MEDICAL REPORT]
+Case ID: CASE_016
+Patient ID: PAT_016
+Patient Name: Elizabeth Allen (SYNTHETIC)
+Age: 39 | Gender: Female
+Date of Service: 2026-09-25
+
+CHIEF COMPLAINT:
+Facial pressure, purulent nasal discharge, nasal congestion for 10 days.
+
+LABORATORY & IMAGING FINDINGS:
+Purulent middle meatus drainage noted on nasal speculum exam.
+
+DIAGNOSIS:
+Sinusitis
+
+PROCEDURES & INTERVENTIONS:
+Nasal endoscopy diagnostic
+
+PRESCRIBED MEDICATIONS & TREATMENT:
+Amoxicillin-Clavulanate 875mg PO BID, Fluticasone nasal spray
+
+PHYSICIAN CLINICAL EVIDENCE & NOTES:
+Purulent sinonasal drainage with maxillary facial pain.
